@@ -872,7 +872,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1022091,Colucci Pizzaria,Restaurante,G2,G2.1,211,Sem compra (3m),0,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Ter,
 1022106,Mercearia Cesar,As 1-4,RI,RI.2,C26,Base ampla — potencial,4,R$ 1.742,~16 cx/mês,Zero|Coca 2L|Kapo|Sabores,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qui,
 1022113,Pesk Pag Dos Amigos,Restaurante,MO,MO.2,M21,Novo na base,,sem histórico,,,Não,Não,1ª compra pendente,Média,"Cliente novo na base, sem histórico de 3 meses",0,0,NAO,Sex,Média
-1022114,Mercearia Jvs,As 1-4,RI,RI.1,C12,Base ampla — cesta mínima,15,R$ 995,~6 cx/mês,Coca 2L|Kapo,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qua,Média
+1022114,Mercearia Jvs,As 1-4,RI,RI.1,C12,Base ampla — cesta mínima,15,R$ 995,~6 cx/mês,Coca 2L|Kapo,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qua,Média
 1022120,Lanc Dainner 30 Horas,Restaurante,G2,G2.1,212,Fortaleza de cobertura,87,R$ 4.075,~31 cx/mês,Zero|Coca 2L|Kapo|Cerveja|Sabores,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Ter,Alta
 1022123,Leo & Lu Lanc,Restaurante,PA,PA.2,P26,Base ampla — cesta mínima,27,R$ 921,~6 cx/mês,Zero,Não,Não,1ª compra pendente,Média,,0,0,NAO,Ter,Média
 1022136,Super Pascoal,As 1-4,UR,UR.1,U13,Grande,100,R$ 29.857,~266 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores,Não,Não,1ª compra pendente,,,0,0,NAO,Qua,
