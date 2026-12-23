@@ -138,7 +138,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1005037,Merc Florenca,Mercearia,G1,G1.1,115,Base ampla — potencial,8,R$ 998,~7 cx/mês,Zero|Coca 2L,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qui,
 1005284,Merc Galdino,As 1-4,AP,AP.3,531,Médio — desenvolvido,93,R$ 15.486,~112 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Seg,
 1005303,Bar Do Lucio,Boteco,G2,G2.1,213,Médio — desenvolvido,100,R$ 15.489,~72 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|ARTD,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Ter,Média
-1005332,Estrela Mar Rest E Pizzaria,Restaurante,G3,G3.2,324,Fortaleza de cobertura,87,R$ 2.235,~17 cx/mês,Zero|Coca 2L,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qui,Alta
+1005332,Estrela Mar Rest E Pizzaria,Restaurante,G3,G3.2,324,Fortaleza de cobertura,87,R$ 2.235,~17 cx/mês,Zero|Coca 2L,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Alta
 1005357,Bar Moreira,Boteco,G2,G2.2,224,Fortaleza de cobertura,92,R$ 1.418,~10 cx/mês,Zero|Coca 2L|Cerveja|ARTD,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Sex,Alta
 1005377,Bar Do Ailton,Boteco,G1,G1.2,126,Base ampla — potencial,42,R$ 1.239,~6 cx/mês,Zero|Cerveja,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Sex,Média
 1005420,Miguels Bar,Boteco,AP,AP.2,524,Fortaleza de cobertura,83,R$ 2.160,~19 cx/mês,Zero|Coca 2L|Cerveja,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qui,
@@ -2094,7 +2094,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1052475,Bar Vandinho,Boteco,PO,PO.1,O12,Fortaleza de cobertura,58,R$ 2.604,~22 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qui,Alta
 1052513,Ki Sabor Lanche,Lanchonete,UR,UR.2,U21,Médio — desenvolvido,93,R$ 8.339,~49 cx/mês,Zero|Coca 2L|Monster|Cerveja|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,Média
 1052563,Champanhe Lanches,Lanchonete,PO,PO.1,O14,Fortaleza de cobertura,100,R$ 3.522,~30 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Sex,Alta
-1052590,Super Granados,As 1-4,G2,G2.2,226,Médio — desenvolvido,63,R$ 12.393,~96 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qui,Média
+1052590,Super Granados,As 1-4,G2,G2.2,226,Médio — desenvolvido,63,R$ 12.393,~96 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Média
 1052596,Panificadora Padeirinho,Padarias,PO,PO.1,O15,Médio — desenvolvido,79,R$ 11.185,~86 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
 1052599,Merc Canaa,As 1-4,PO,PO.1,O11,Fortaleza de cobertura,22,R$ 2.158,~21 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|ARTD,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Ter,
 1052659,Panif Pao E Paes,Padarias,RV,RV.2,R21,Grande,90,R$ 23.300,~212 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Sabores|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,
@@ -3483,7 +3483,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1082798,Lanche Acai - T23,Outros Canais,G3,G3.1,313,Base ampla — potencial,,R$ 3.357,~31 cx/mês,Zero|Coca 2L|Kapo|Monster,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter - Qui,Média
 1082805,Pamonharia L.I,Lanchonete,AN,AN.3,A32,Fortaleza de cobertura,87,R$ 2.487,~17 cx/mês,Zero|Coca 2L|Monster|Cerveja,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Ter,Alta
 1082848,Bar E Merc Feliz,Mercearia,IT,IT.2,I25,Fortaleza de cobertura,42,R$ 4.486,~32 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
-1082863,Rest Parada Bonita,Outros Canais,IT,IT.2,I21,Fortaleza de cobertura,,R$ 5.405,~36 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Cerveja 600,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
+1082863,Rest Parada Bonita,Outros Canais,IT,IT.2,I21,Fortaleza de cobertura,,R$ 5.405,~36 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Cerveja 600,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Alta
 1082901,Dist De Bebidas Diniz,Mercearia,G1,G1.2,127,Base ampla — potencial,4,R$ 1.165,~7 cx/mês,Zero|Coca 2L|Cerveja|Sabores,Sim,Não,1ª compra pendente,,,0,0,SIM,Qua,
 1082908,Mercearia Novo Acordo,As 1-4,PA,PA.3,P36,Fortaleza de cobertura,15,R$ 1.975,~22 cx/mês,Zero|Kapo|Powerade|Monster|Cerveja,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
 1082914,Paulista Bar,Boteco,PA,PA.3,P34,Fortaleza de cobertura,50,R$ 1.541,~13 cx/mês,Zero|Coca 2L|Cerveja|Cerveja 600|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
@@ -3577,7 +3577,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1084601,Banca De Revista,Outros Canais,AP,AP.2,524,Base ampla — cesta mínima,,R$ 1.379,~15 cx/mês,Zero|Monster,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
 1084616,Mercearia Ponto Certo,Mercearia,G2,G2.1,213,Sem compra (3m),0,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Ter,
 1084624,Panif E Conf Minas Pao,Padarias,G2,G2.2,226,Base ampla — potencial,12,R$ 1.262,~7 cx/mês,Coca 2L,Sim,Não,1ª compra pendente,,,0,0,SIM,Qui,
-1084625,Mercearia Queiroz,As 1-4,G1,G1.2,127,Fortaleza de cobertura,15,R$ 2.350,~19 cx/mês,Zero|Coca 2L|Monster|Cerveja|Sabores,Sim,Não,1ª compra pendente,,,0,0,SIM,Qui,
+1084625,Mercearia Queiroz,As 1-4,G1,G1.2,127,Fortaleza de cobertura,15,R$ 2.350,~19 cx/mês,Zero|Coca 2L|Monster|Cerveja|Sabores,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,
 1084638,Mercearia Lara,As 1-4,G1,G1.1,116,Médio — desenvolvido,83,R$ 15.922,~133 cx/mês,Zero|Kapo|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
 1084643,Pacatos Supermercado,As 1-4,AP,AP.2,523,Fortaleza de cobertura,48,R$ 3.492,~29 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Sabores|Eisenbahn,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Seg,Alta
 1084649,Distribuidora Da Mata,As 1-4,SL,SL.1,S14,Fortaleza de cobertura,26,R$ 1.601,~21 cx/mês,Coca 2L|Kapo|Powerade|Monster|Cerveja|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Seg,Alta
@@ -3925,7 +3925,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1089932,Georgia Hotel,Outros Canais,PO,PO.1,O13,Fortaleza de cobertura,,R$ 2.904,~25 cx/mês,Zero|Kapo|Powerade|Monster|Cerveja|Eisenbahn|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Sex,Alta
 1089934,Supermercado Brasil,As 1-4,RI,RI.1,C14,Médio — desenvolvido,59,R$ 7.984,~73 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Não,Recompra a reativar,,,0,0,SIM,Seg,
 1089942,Supemercado Alas,As 1-4,UR,UR.2,U22,Médio — desenvolvido,70,R$ 12.399,~98 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Sex,
-1090000,Nossa Mercearia,As 1-4,SL,SL.1,S11,Fortaleza de cobertura,37,R$ 2.885,~24 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn|ARTD,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qui,Alta
+1090000,Nossa Mercearia,As 1-4,SL,SL.1,S11,Fortaleza de cobertura,37,R$ 2.885,~24 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Alta
 1090020,Emporio Das Bebidas,Adegas,G2,G2.1,211,Grande,,R$ 25.178,~162 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Cerveja 600,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Ter - Qui,
 1090047,Mercearia Girasol,Padarias,RV,RV.1,R14,Base ampla — potencial,14,R$ 507,~4 cx/mês,Coca 2L|Kapo|Monster,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Qua,Média
 1090079,Frango Assado Gaucho,Outros Canais,G1,G1.2,127,Grande,,R$ 31.925,~171 cx/mês,Cerveja|Cerveja 600|Sabores|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua - Sex,
@@ -4240,7 +4240,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1092851,Supermercado Baratao,As 1-4,DI,DI.1,D13,Fortaleza de cobertura,52,R$ 5.371,~36 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Ter,Alta
 1092856,Bar Dois Irmaos,Boteco,DI,DI.1,D13,Fortaleza de cobertura,67,R$ 1.046,~7 cx/mês,Zero|Coca 2L|Kapo|Monster,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Seg,Alta
 1092857,Bar Do Maeu,Boteco,DI,DI.1,D13,Médio — desenvolvido,92,R$ 13.245,~94 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Ter,Média
-1092874,Restaurante Dormitorio L D,Restaurante,DI,DI.1,D13,Médio — desenvolvido,87,R$ 7.368,~51 cx/mês,Zero|Coca 2L|Powerade|Monster|Sabores|ARTD,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qui,Média
+1092874,Restaurante Dormitorio L D,Restaurante,DI,DI.1,D13,Médio — desenvolvido,87,R$ 7.368,~51 cx/mês,Zero|Coca 2L|Powerade|Monster|Sabores|ARTD,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Média
 1092880,Sorveria Lanchonete Lira,Lanchonete,DI,DI.1,D13,Fortaleza de cobertura,60,R$ 1.194,~9 cx/mês,Zero|Coca 2L|Kapo,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
 1092887,Pizzaria Central,Boteco,DI,DI.1,D13,Fortaleza de cobertura,17,R$ 2.226,~13 cx/mês,Zero|Coca 2L|Kapo|Sabores|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
 1092889,Bar Ribeiro,Boteco,DI,DI.1,D13,Fortaleza de cobertura,33,R$ 1.594,~11 cx/mês,Coca 2L|Kapo|Monster|Cerveja|Eisenbahn|ARTD,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qui,
@@ -5962,7 +5962,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1116855,Disk Cerveja Rodrigues,Adegas,PA,PA.3,P33,Médio — desenvolvido,,R$ 15.416,~105 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|ARTD,Sim,Não,Recompra a reativar,,,0,0,SIM,Ter,
 1116862,Supermercado Luz,As 1-4,PA,PA.3,P36,Médio — desenvolvido,78,R$ 9.096,~87 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
 1116876,Restaurante Tempero Cristao,Restaurante,PA,PA.2,P24,Fortaleza de cobertura,93,R$ 1.601,~16 cx/mês,Zero|Kapo,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qui,Alta
-1116902,Distribuidora Dos Amigos,Mercearia,AP,AP.2,526,Médio — a desenvolver,21,R$ 6.186,~53 cx/mês,Coca 2L|Kapo|Monster|Cerveja,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Qui,Média
+1116902,Distribuidora Dos Amigos,Mercearia,AP,AP.2,526,Médio — a desenvolver,21,R$ 6.186,~53 cx/mês,Coca 2L|Kapo|Monster|Cerveja,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Média
 1116924,Distribuidora Polar,Adegas,G1,G1.2,122,Grande,,R$ 30.498,~237 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
 1116939,Espetaria Barao,Restaurante,GU,GU.1,G15,Médio — desenvolvido,80,R$ 9.569,~87 cx/mês,Zero|Powerade|Cerveja|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,Média
 1116940,Rl Distribuidora De Bebidas,Adegas,GU,GU.1,G15,Grande conta,,R$ 73.661,~647 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Ter,
@@ -6103,7 +6103,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1118391,Supermercado Almeida,As 1-4,G2,G2.1,215,Fortaleza de cobertura,11,R$ 1.116,~11 cx/mês,Zero|Coca 2L|Kapo|Cerveja|Eisenbahn|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Qui,Alta
 1118408,Bar Ailton,Boteco,AN,AN.1,A14,Base ampla — potencial,50,R$ 2.319,~10 cx/mês,Zero|Cerveja|Cerveja 600,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,
 1118415,Subway Brasil Park Shopping,Restaurante,AN,AN.1,T29,Grande,80,R$ 28.305,~279 cx/mês,Zero|Monster,Não,Não,1ª compra pendente,,,0,0,NAO,Seg - Qua,
-1118420,Merc Soares,Boteco,G2,G2.2,227,Base ampla — potencial,17,R$ 737,~3 cx/mês,Coca 2L|Cerveja|Cerveja 600,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qui,Média
+1118420,Merc Soares,Boteco,G2,G2.2,227,Base ampla — potencial,17,R$ 737,~3 cx/mês,Coca 2L|Cerveja|Cerveja 600,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Média
 1118432,Subway Trindade Centro,Restaurante,G3,G3.3,T07,Base ampla — potencial,53,R$ 4.882,~52 cx/mês,Zero|Monster,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg - Qua,Média
 1118435,Subway Vera Cruz,Restaurante,G3,G3.3,T07,Médio — desenvolvido,80,R$ 10.150,~111 cx/mês,Zero|Monster,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg - Qui,Média
 1118458,Nice Restaurante,Restaurante,G2,G2.2,226,Médio — desenvolvido,93,R$ 17.079,~84 cx/mês,Zero|Sabores,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Sex,
@@ -6678,7 +6678,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1124055,Mercearia Forte Gas,As 1-4,G1,G1.2,124,Grande conta,4,R$ 207.964,~1888 cx/mês,Zero|Coca 2L|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter - Qui,
 1124057,Nus Bar,Boteco,DI,DI.1,D14,Fortaleza de cobertura,75,R$ 1.689,~12 cx/mês,Zero|Coca 2L|Monster|ARTD,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Seg,Alta
 1124058,Sorveteria Gelado,Outros Canais,DI,DI.1,D14,Base ampla — potencial,,R$ 977,~10 cx/mês,Zero|Kapo|Monster,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Ter,Média
-1124074,Vitoria Chopp,Boteco,G2,G2.2,222,Base ampla — potencial,33,R$ 1.037,~6 cx/mês,Zero|Coca 2L|Powerade|ARTD,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qui,Média
+1124074,Vitoria Chopp,Boteco,G2,G2.2,222,Base ampla — potencial,33,R$ 1.037,~6 cx/mês,Zero|Coca 2L|Powerade|ARTD,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Média
 1124103,Super Te,As 1-4,AN,AN.2,A27,Fortaleza de cobertura,19,R$ 4.147,~31 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
 1124112,Barbearia Modelo,Outros Canais,G1,G1.1,113,Novo na base,,sem histórico,,,Sim,Sim,1ª compra feita este mês,—,"Cliente novo na base, sem histórico de 3 meses",1,0,SIM,Qua,Média
 1124123,Dist Point Certo,Adegas,GU,GU.2,G26,Médio — desenvolvido,,R$ 12.938,~94 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
@@ -6975,7 +6975,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1127917,Emporio In Box,As 1-4,AP,AP.3,536,Fortaleza de cobertura,70,R$ 3.256,~32 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Sex,Alta
 1127923,Dist Cevada Barasil,Adegas,G3,G3.1,312,Base ampla — potencial,,R$ 553,~3 cx/mês,Zero,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Ter - Qui,Média
 1127926,Subway Norte Ferroviario,Restaurante,G3,G3.3,T07,Base ampla — cesta mínima,27,R$ 3.646,~36 cx/mês,Zero|Monster,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg - Qua,Média
-1127928,Megha Frios,As 1-4,G3,G3.2,324,Base ampla — potencial,26,R$ 4.859,~40 cx/mês,Zero|Coca 2L|Sabores,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Qui,Média
+1127928,Megha Frios,As 1-4,G3,G3.2,324,Base ampla — potencial,26,R$ 4.859,~40 cx/mês,Zero|Coca 2L|Sabores,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Média
 1127940,Waster Dist De Bebidas E Cia,Adegas,MO,MO.2,M24,Grande,,R$ 36.741,~220 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|ARTD,Sim,Não,1ª compra pendente,,,0,0,SIM,Ter,
 1127949,Butecos Beer,Boteco,GU,GU.1,G13,Base ampla — cesta mínima,33,R$ 1.071,~10 cx/mês,,Não,Não,1ª compra pendente,Média,,0,0,NAO,Ter,Média
 1127982,Dist De Beb Silva Paulo,Adegas,AP,AP.2,521,Médio — desenvolvido,,R$ 12.357,~133 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
@@ -7153,7 +7153,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1129866,Bar Do Iranildo,Boteco,RV,RV.2,R22,Sem compra (3m),0,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Ter,
 1129870,Panif Sonho,Padarias,G1,G1.1,117,Base ampla — potencial,43,R$ 4.030,~33 cx/mês,Zero|Coca 2L|Kapo|Powerade,Sim,Não,1ª compra pendente,,,0,0,SIM,Sex,
 1129873,La Pizza,Restaurante,AP,AP.3,532,Médio — desenvolvido,87,R$ 12.069,~87 cx/mês,Zero|Coca 2L|Monster|Cerveja,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Ter,Média
-1129881,Distribuidora Mendes,Mercearia,SL,SL.1,S11,Fortaleza de cobertura,12,R$ 2.236,~19 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Qui,Alta
+1129881,Distribuidora Mendes,Mercearia,SL,SL.1,S11,Fortaleza de cobertura,12,R$ 2.236,~19 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Alta
 1129909,Rest Da Lucia,Restaurante,G1,G1.2,121,Médio — desenvolvido,87,R$ 16.902,~102 cx/mês,Zero|Coca 2L|Powerade|Monster|Sabores,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qua,
 1129917,Shiva Alt Bar,Boteco,G3,G3.1,316,Médio — desenvolvido,75,R$ 8.851,~53 cx/mês,Zero|Cerveja|Cerveja 600|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua - Sex,
 1129928,Mercado Maua,As 1-4,PO,PO.1,O13,Base ampla — potencial,4,R$ 390,~3 cx/mês,Coca 2L|Cerveja,Não,Não,1ª compra pendente,Média,,0,0,NAO,Ter,Média
@@ -8071,7 +8071,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1139889,Bar Vila Baiana,Boteco,DI,DI.1,D14,Médio — desenvolvido,75,R$ 6.310,~37 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Sabores,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
 1139894,Spaço Café,Restaurante,G3,G3.1,314,Base ampla — cesta mínima,40,R$ 1.444,~7 cx/mês,Zero,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Ter - Qui,Média
 1139904,Galego Bar,Boteco,RV,RV.1,R16,Fortaleza de cobertura,75,R$ 1.240,~7 cx/mês,Zero|Coca 2L|Cerveja|Cerveja 600,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Seg,Alta
-1139911,Mercearia Bom Preço,Mercearia,G3,G3.2,324,Base ampla — potencial,8,R$ 3.551,~21 cx/mês,Zero|Coca 2L|Kapo|Cerveja,Sim,Não,1ª compra pendente,,,0,0,SIM,Qui,
+1139911,Mercearia Bom Preço,Mercearia,G3,G3.2,324,Base ampla — potencial,8,R$ 3.551,~21 cx/mês,Zero|Coca 2L|Kapo|Cerveja,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,
 1139912,Panif Lucas,Padarias,AN,AN.1,A15,Fortaleza de cobertura,14,R$ 1.147,~8 cx/mês,Coca 2L|Kapo|Monster|Cerveja|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Qui,Alta
 1139921,Bar E Rest Rio Escu,Boteco,GU,GU.2,G24,Fortaleza de cobertura,67,R$ 4.037,~26 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qua,Alta
 1139928,Comercial Confianca,Adegas,AP,AP.2,527,Médio — desenvolvido,,R$ 6.213,~55 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Sabores|Eisenbahn,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qua,Média
@@ -8112,7 +8112,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1140291,Jantinha Skina Grill,Outros Canais,RV,RV.1,R14,Base ampla — potencial,,R$ 3.632,~21 cx/mês,Coca 2L|Kapo|Sabores,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qua,Média
 1140305,Restaurante Divino Sabor,Restaurante,G3,G3.1,312,Médio — desenvolvido,80,R$ 8.185,~42 cx/mês,Zero,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Ter - Qui,Média
 1140319,R S Lanches,Lanchonete,DI,DI.1,D15,Base ampla — cesta mínima,47,R$ 1.020,~11 cx/mês,Zero|Kapo,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Sex,Média
-1140323,Merc Panif Santa Rosa,As 1-4,IT,IT.2,I21,Base ampla — potencial,11,R$ 474,~5 cx/mês,Zero|Kapo|Powerade,Sim,Não,1ª compra pendente,,,0,0,SIM,Qui,
+1140323,Merc Panif Santa Rosa,As 1-4,IT,IT.2,I21,Base ampla — potencial,11,R$ 474,~5 cx/mês,Zero|Kapo|Powerade,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,
 1140324,Bar Do Tiao,Boteco,IT,IT.2,I21,Fortaleza de cobertura,50,R$ 1.761,~13 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Qui,Alta
 1140326,A Quicheria,Lanchonete,G3,G3.2,321,Base ampla — cesta mínima,47,R$ 745,~9 cx/mês,Zero,Sim,Não,Recompra a reativar,,,0,0,SIM,Seg,
 1140328,Pastelaria Ki Pasteis,Lanchonete,AP,AP.2,525,Médio — a desenvolver,0,R$ 6.211,~35 cx/mês,Zero|Kapo,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
@@ -8353,7 +8353,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1142934,Bar Estrela Dourada,Boteco,DI,DI.1,D14,Base ampla — cesta mínima,42,R$ 579,~4 cx/mês,Zero|Coca 2L,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Seg,Média
 1142935,Bar Do Julio,Boteco,DI,DI.1,D14,Base ampla — potencial,33,R$ 985,~4 cx/mês,Zero|Cerveja|Cerveja 600,Não,Não,1ª compra pendente,Média,,0,0,NAO,Sex,Média
 1142938,Rest Agenda 21,Lanchonete,DI,DI.1,D14,Médio — desenvolvido,80,R$ 6.528,~39 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Eisenbahn|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
-1142949,Prime Pont Conveniência,Lj. Conveniências,PA,PA.3,P31,Fortaleza de cobertura,,R$ 4.782,~39 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,,,0,0,SIM,Qui,
+1142949,Prime Pont Conveniência,Lj. Conveniências,PA,PA.3,P31,Fortaleza de cobertura,,R$ 4.782,~39 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn|ARTD,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,
 1142956,Super Soares,As 1-4,MO,MO.1,M13,Médio — desenvolvido,78,R$ 15.894,~138 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
 1142970,Ta Bom Distribuidora,Adegas,GU,GU.2,G23,Base ampla — cesta mínima,,R$ 568,~2 cx/mês,Coca 2L,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qui,
 1142985,Bar Sertanejo,Boteco,RI,RI.2,C23,Fortaleza de cobertura,92,R$ 4.367,~34 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Cerveja 600,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
@@ -8908,7 +8908,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1148634,Bar Esquinão,Boteco,G1,G1.2,121,Fortaleza de cobertura,67,R$ 2.646,~16 cx/mês,Zero|Coca 2L|Cerveja|Cerveja 600|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Sex,Alta
 1148642,Santa Ceia Casa De Pães,Padarias,G3,G3.2,324,Grande,74,R$ 28.247,~219 cx/mês,Zero|Coca 2L|Kapo|Monster|Sabores,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,
 1148652,Disk Bebidas Do Leo,Adegas,GU,GU.2,G22,Fortaleza de cobertura,,R$ 2.629,~26 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Cerveja 600,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
-1148671,Souza Bebidas,As 1-4,RI,RI.2,C22,Fortaleza de cobertura,26,R$ 3.122,~28 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Sabores,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1148671,Souza Bebidas,As 1-4,RI,RI.2,C22,Fortaleza de cobertura,26,R$ 3.122,~28 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Sabores,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1148698,Super Cachoeira,As 1-4,AP,AP.2,527,Base ampla — cesta mínima,11,R$ 599,~5 cx/mês,Coca 2L,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg,Média
 1148701,Supermercado Indaia,Mercearia,AN,AN.2,A25,Fortaleza de cobertura,17,R$ 5.626,~45 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Sex,Alta
 1148721,Wr Fabrica De Salgados E Lanchonete,Lanchonete,G2,G2.1,216,Fortaleza de cobertura,80,R$ 3.337,~21 cx/mês,Zero|Coca 2L,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
@@ -9340,7 +9340,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1152296,Pirikas Lanches,Outros Canais,UR,UR.1,U15,Médio — desenvolvido,,R$ 6.459,~34 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Cerveja 600|Sabores,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Seg,Média
 1152316,Panificadora Central,Padarias,MO,MO.2,M26,Médio — desenvolvido,74,R$ 9.272,~57 cx/mês,Zero|Coca 2L|Kapo|Powerade|Sabores|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qua,Média
 1152330,Emporio Santana E Assunçao,As 1-4,SL,SL.1,S15,Grande,100,R$ 35.666,~271 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn,Sim,Não,Recompra a reativar,,,0,0,SIM,Qua,
-1152335,Supermercado Pague Menos,As 1-4,PA,PA.1,P15,Grande,100,R$ 40.202,~294 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1152335,Supermercado Pague Menos,As 1-4,PA,PA.1,P15,Grande,100,R$ 40.202,~294 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1152336,Lanchonete Do Hospital,Lanchonete,G2,G2.1,211,Base ampla — potencial,7,R$ 1.374,~7 cx/mês,Coca 2L|Cerveja|Cerveja 600|Eisenbahn,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qui,
 1152348,Sophia Cestas E Confeitarias,Padarias,G1,G1.2,122,Médio — desenvolvido,90,R$ 10.237,~84 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Sabores,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,Média
 1152349,Arco Íris Dist,Adegas,AP,AP.2,524,Grande,,R$ 23.887,~183 cx/mês,Zero|Coca 2L|Monster|Cerveja|Sabores|Eisenbahn,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
@@ -9389,7 +9389,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1152613,Castelo Dist De Bebidas,Adegas,AP,AP.2,522,Médio — desenvolvido,,R$ 18.353,~168 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
 1152624,Subway Jd Nova Esperança,Restaurante,G3,G3.3,T07,Médio — desenvolvido,80,R$ 12.828,~155 cx/mês,Zero|Monster,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg - Qui,Média
 1152629,Super Vieira,As 1-4,G1,G1.1,114,Fortaleza de cobertura,11,R$ 2.805,~24 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Sex,Alta
-1152635,Emporio E Mercearia,As 1-4,GU,GU.2,G24,Grande conta,74,R$ 61.833,~619 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1152635,Emporio E Mercearia,As 1-4,GU,GU.2,G24,Grande conta,74,R$ 61.833,~619 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1152643,Rest Hotel Dias,Restaurante,SL,SL.1,S15,Médio — desenvolvido,73,R$ 8.406,~62 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Sabores|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Ter,Média
 1152646,Supermercado Debora Luisa,Mercearia,MO,MO.2,M25,Fortaleza de cobertura,12,R$ 4.810,~36 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
 1152666,Mercearia Da Carminha,Mercearia,IT,IT.2,I25,Base ampla — potencial,0,R$ 343,~3 cx/mês,,Não,Não,1ª compra pendente,Média,,0,0,NAO,Ter,Média
@@ -9407,7 +9407,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1152732,Mercearia Do Marcio,As 1-4,PO,PO.1,O13,Médio — desenvolvido,48,R$ 10.667,~80 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
 1152741,Moriá Lanchonete,Lanchonete,G2,G2.1,216,Médio — desenvolvido,100,R$ 12.053,~101 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,,,0,0,SIM,Qui,
 1152752,Goiás Distibuidora,Adegas,G1,G1.2,125,Fortaleza de cobertura,,R$ 3.492,~35 cx/mês,Zero|Coca 2L|Kapo|Monster|Sabores,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Ter,Alta
-1152756,Point Do Sorvete,Lanchonete,PA,PA.1,P13,Fortaleza de cobertura,73,R$ 3.271,~22 cx/mês,Zero|Coca 2L|Kapo|Powerade,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qui,Alta
+1152756,Point Do Sorvete,Lanchonete,PA,PA.1,P13,Fortaleza de cobertura,73,R$ 3.271,~22 cx/mês,Zero|Coca 2L|Kapo|Powerade,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Alta
 1152759,Casa De Carne E Mini Mercado Indust,As 1-4,PA,PA.3,P33,Médio — desenvolvido,52,R$ 9.982,~75 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
 1152773,Pastelaria Do Gordinho,Lanchonete,RI,RI.2,C22,Médio — desenvolvido,87,R$ 12.017,~75 cx/mês,Zero|Coca 2L|Sabores,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg,Média
 1152790,Sportv Bar,Outros Canais,IT,IT.2,I25,Médio — a desenvolver,,R$ 6.430,~35 cx/mês,Monster|Cerveja|Cerveja 600,Não,Não,1ª compra pendente,Média,,0,0,NAO,Sex,Média
@@ -9442,7 +9442,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1152958,Churrascaria Do Rone,Restaurante,IT,IT.1,I11,Médio — desenvolvido,93,R$ 8.020,~52 cx/mês,Zero|Coca 2L|Cerveja|Cerveja 600,Não,Não,1ª compra pendente,Média,,0,0,NAO,Ter,Média
 1152960,Du Kareka Rest E Churras,Restaurante,PA,PA.1,P13,Fortaleza de cobertura,93,R$ 3.700,~23 cx/mês,Zero|Kapo|Cerveja,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Ter,Alta
 1152961,Comercial Batan,As 1-4,RI,RI.1,C12,Fortaleza de cobertura,7,R$ 664,~4 cx/mês,Kapo|Powerade|Monster|Cerveja|Cerveja 600,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Qua,Alta
-1152973,Supermercado São Francisco De Assis,As 1-4,G1,G1.1,112,Grande,81,R$ 22.914,~224 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1152973,Supermercado São Francisco De Assis,As 1-4,G1,G1.1,112,Grande,81,R$ 22.914,~224 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1152981,Natucoco Dist. De Bebidas E Minibox,As 1-4,PA,PA.2,P24,Médio — desenvolvido,96,R$ 17.014,~140 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,
 1152983,Daniel & Cia Bebidas,Adegas,G1,G1.1,117,Base ampla — potencial,,R$ 1.482,~14 cx/mês,Coca 2L|Monster|Cerveja|ARTD,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Sex,Média
 1152991,Bar Da Terezinha,Boteco,RV,RV.1,R13,Fortaleza de cobertura,33,R$ 2.300,~16 cx/mês,Coca 2L|Monster|Cerveja|Cerveja 600|Eisenbahn,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Sex,
@@ -10147,7 +10147,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1158665,Bar Do Alemão 2,Boteco,G2,G2.2,227,Base ampla — potencial,25,R$ 1.682,~8 cx/mês,,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Ter,Média
 1158670,Conveniencia Ferreira,As 1-4,RI,RI.1,C11,Médio — desenvolvido,11,R$ 6.588,~58 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
 1158671,Pamonharia Sabor Nobre,Outros Canais,G1,G1.1,112,Base ampla — potencial,,R$ 1.154,~10 cx/mês,Coca 2L|Kapo|Cerveja|Cerveja 600,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
-1158684,Super Regional,As 1-4,G1,G1.2,123,Médio — desenvolvido,19,R$ 6.498,~53 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qui,Média
+1158684,Super Regional,As 1-4,G1,G1.2,123,Médio — desenvolvido,19,R$ 6.498,~53 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn|ARTD,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Média
 1158695,Pastelarte,Lanchonete,G2,G2.2,223,Médio — desenvolvido,87,R$ 10.484,~70 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Ter,Média
 1158717,Emporio Bougainville Bebidas,Adegas,G1,G1.2,124,Fortaleza de cobertura,,R$ 844,~8 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
 1158722,Um2 Espetinho Com Arroz,Lanchonete,AN,AN.3,A33,Fortaleza de cobertura,93,R$ 3.361,~26 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Eisenbahn,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Ter,Alta
@@ -10703,7 +10703,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1162714,Altas Horas Distribuidora De Bebida,Adegas,AP,AP.2,526,Base ampla — potencial,,R$ 1.918,~16 cx/mês,Coca 2L|Sabores,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qui,Média
 1162719,Dist Jl,Boteco,AN,AN.2,A23,Base ampla — potencial,33,R$ 423,~3 cx/mês,Zero|Cerveja|Cerveja 600|Eisenbahn,Não,Não,1ª compra pendente,Média,,0,0,NAO,Sex,Média
 1162722,Mercearia Coelho,Adegas,G1,G1.2,126,Base ampla — potencial,,R$ 1.126,~11 cx/mês,Zero|Coca 2L|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
-1162729,Casa De Carne Pantanal,Mercearia,MO,MO.1,M14,Base ampla — potencial,21,R$ 2.773,~22 cx/mês,Zero|Coca 2L|Kapo|Monster,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qui,Média
+1162729,Casa De Carne Pantanal,Mercearia,MO,MO.1,M14,Base ampla — potencial,21,R$ 2.773,~22 cx/mês,Zero|Coca 2L|Kapo|Monster,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Média
 1162749,Emporio Rosa Dos Ventos,As 1-4,G1,G1.2,125,Médio — desenvolvido,78,R$ 17.904,~145 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
 1162755,Pastelaria Do Abacate,Lanchonete,IT,IT.2,I23,Fortaleza de cobertura,80,R$ 1.614,~18 cx/mês,Zero|Cerveja|Cerveja 600|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Ter,Alta
 1162758,Mundo Das Bebidas Empório,As 1-4,G1,G1.2,127,Grande,33,R$ 25.621,~240 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,,,0,0,SIM,Sex,
@@ -11788,7 +11788,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1170625,Armazem Atacarejo,As 1-4,RI,RI.1,C14,Médio — desenvolvido,96,R$ 10.861,~88 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Sex,Média
 1170631,Bar Do Velhinho,Boteco,RI,RI.1,C15,Base ampla — potencial,33,R$ 1.143,~5 cx/mês,Kapo|Powerade|Cerveja|Cerveja 600,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg,Média
 1170633,Casa De Carnes Ponto Certo,Mercearia,G2,G2.2,227,Fortaleza de cobertura,17,R$ 5.347,~38 cx/mês,Zero|Coca 2L|Monster|Cerveja|Sabores,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Sex,Alta
-1170635,O Paulistinha Delivery,Outros Canais,G3,G3.1,312,Médio — a desenvolver,,R$ 11.887,~88 cx/mês,Zero,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Ter - Qui,Média
+1170635,O Paulistinha Delivery,Outros Canais,G3,G3.1,312,Médio — a desenvolver,,R$ 11.887,~88 cx/mês,Zero,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Ter - Qui,Média
 1170636,Bar Do Baixinho,Boteco,RV,RV.2,R23,Grande,92,R$ 23.986,~149 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Cerveja 600,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
 1170638,Concorrência Bar,Boteco,G2,G2.1,212,Base ampla — potencial,33,R$ 1.078,~7 cx/mês,Zero|Cerveja|Cerveja 600,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg,Média
 1170642,Empório Dois Irmãos,As 1-4,G2,G2.2,226,Médio — desenvolvido,44,R$ 14.146,~132 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores,Sim,Não,1ª compra pendente,,,0,0,SIM,Seg,
@@ -12234,7 +12234,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1173311,Big Lar Anápolis Centro,Outros Canais,AN,AN.2,A26,Base ampla — potencial,,R$ 4.995,~34 cx/mês,Zero|Coca 2L|Kapo|Monster,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
 1173324,Bebidão Rioverdense,As 1-4,SL,SL.2,S21,Grande conta,0,R$ 90.976,~504 cx/mês,Zero|Monster|Cerveja|Cerveja 600,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter - Sex,
 1173327,Didu Pneus,Outros Canais,IT,IT.1,I15,Médio — desenvolvido,,R$ 6.929,~55 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
-1173328,Bar E Lanchonete Real,Lanchonete,G1,G1.1,116,Base ampla — potencial,33,R$ 962,~6 cx/mês,Cerveja,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1173328,Bar E Lanchonete Real,Lanchonete,G1,G1.1,116,Base ampla — potencial,33,R$ 962,~6 cx/mês,Cerveja,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1173342,Supermercado J.A,As 1-4,G3,G3.2,323,Grande conta,41,R$ 1.322.577,~9121 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter - Qui,
 1173350,Quiosque Paraiba,Boteco,SL,SL.1,S16,Fortaleza de cobertura,50,R$ 2.017,~11 cx/mês,Zero|Coca 2L|Cerveja|Cerveja 600|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Seg,Alta
 1173363,Hiper Frios E Con,Adegas,GU,GU.2,G21,Médio — desenvolvido,,R$ 8.782,~66 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,
@@ -12353,7 +12353,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1174192,Panificadora Ribeiro,Lanchonete,GU,GU.2,G25,Fortaleza de cobertura,67,R$ 3.195,~24 cx/mês,Zero|Coca 2L|Powerade|Cerveja|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,
 1174196,Dist Bom Motivo,Adegas,UR,UR.1,U13,Grande,,R$ 27.194,~277 cx/mês,Zero|Kapo|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
 1174207,Sorv Lima Limao 2,Outros Canais,PO,PO.1,O15,Base ampla — potencial,,R$ 1.449,~13 cx/mês,Zero|Kapo|Powerade|Monster,Não,Não,1ª compra pendente,Média,,0,0,NAO,Ter,Média
-1174208,Bar Gomes,Boteco,IT,IT.1,I13,Fortaleza de cobertura,33,R$ 1.679,~7 cx/mês,Zero|Coca 2L|Kapo|Cerveja|Cerveja 600|ARTD,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qui,Alta
+1174208,Bar Gomes,Boteco,IT,IT.1,I13,Fortaleza de cobertura,33,R$ 1.679,~7 cx/mês,Zero|Coca 2L|Kapo|Cerveja|Cerveja 600|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Alta
 1174222,Espetinho Martins,Restaurante,AN,AN.3,A31,Fortaleza de cobertura,100,R$ 4.443,~28 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Sabores|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qua,Alta
 1174228,Super Real Supermercados,As 1-4,G1,G1.2,123,Médio — desenvolvido,22,R$ 7.844,~75 cx/mês,Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
 1174229,Emporio Negrão De Lima,Mercearia,G2,G2.2,224,Base ampla — potencial,0,R$ 428,~3 cx/mês,Zero|Coca 2L|Cerveja,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
@@ -12972,7 +12972,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1178066,Distribuidora De Bebidas Spl,Adegas,AP,AP.3,531,Fortaleza de cobertura,,R$ 1.320,~11 cx/mês,Zero|Coca 2L|Cerveja|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Ter,Alta
 1178071,Redtaurante Delicias Da Vilma,Restaurante,G3,G3.2,321,Médio — desenvolvido,87,R$ 13.925,~93 cx/mês,Zero|Coca 2L,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Sex,Média
 1178072,Jarbas Confeitaria,Padarias,MO,MO.1,M12,Fortaleza de cobertura,29,R$ 1.447,~14 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,Alta
-1178074,Supermercado Pai E Filho,As 1-4,G2,G2.2,226,Médio — desenvolvido,67,R$ 16.256,~115 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1178074,Supermercado Pai E Filho,As 1-4,G2,G2.2,226,Médio — desenvolvido,67,R$ 16.256,~115 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1178080,Churrasquinho Do Miau,Outros Canais,G3,G3.2,324,Fortaleza de cobertura,,R$ 1.650,~13 cx/mês,Zero|Coca 2L|Kapo|Cerveja|Eisenbahn,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Qua,Alta
 1178084,Lanchonete E Sorveteria Só Mel,Lanchonete,UR,UR.2,U23,Médio — desenvolvido,100,R$ 7.021,~53 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Ter,Média
 1178094,Pizza Z Parque Amazonia,Restaurante,G3,G3.2,325,Base ampla — potencial,47,R$ 5.516,~45 cx/mês,Zero|Coca 2L|Powerade|Cerveja,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Sex,Média
@@ -13042,7 +13042,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1178481,Emporio Moinhos,Adegas,G1,G1.2,124,Base ampla — cesta mínima,,R$ 1.871,~14 cx/mês,Zero|Coca 2L,Sim,Não,1ª compra pendente,,,0,0,SIM,Sex,
 1178483,Petronio Churrascaria,Restaurante,DI,DI.1,D12,Médio — desenvolvido,80,R$ 6.831,~46 cx/mês,Zero|Coca 2L|ARTD,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qui,
 1178493,Ponto Certo Bebida Gelada,Adegas,RV,RV.1,R13,Médio — desenvolvido,,R$ 10.564,~92 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg,Média
-1178503,Salgados Ibiza,Lanchonete,MO,MO.2,M25,Fortaleza de cobertura,93,R$ 4.426,~36 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
+1178503,Salgados Ibiza,Lanchonete,MO,MO.2,M25,Fortaleza de cobertura,93,R$ 4.426,~36 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|ARTD,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Alta
 1178516,Caramba Sorv Praia,Outros Canais,MO,MO.2,M23,Médio — a desenvolver,,R$ 10.915,~72 cx/mês,Zero|Cerveja,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Ter,Média
 1178519,Merc Tutti Fruti,Mercearia,IT,IT.2,I23,Fortaleza de cobertura,12,R$ 2.921,~24 cx/mês,Zero|Monster|Cerveja|Cerveja 600|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
 1178520,Lu Machado Fotografia,Lanchonete,PA,PA.2,P25,Fortaleza de cobertura,80,R$ 1.829,~15 cx/mês,Zero|Kapo|Monster|ARTD,Sim,Não,Recompra a reativar,,,0,0,SIM,Qua,
@@ -13051,7 +13051,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1178525,Bar Sao Cristovao,Boteco,IT,IT.1,I12,Fortaleza de cobertura,83,R$ 2.174,~13 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Qui,Alta
 1178526,Marcao Refeicoes E Eventos,Restaurante,PA,PA.1,P13,Médio — desenvolvido,100,R$ 7.913,~60 cx/mês,Zero,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Qua,Média
 1178529,Distribuidora De Bebidas Fim De Tar,Boteco,G2,G2.1,212,Base ampla — potencial,0,R$ 195,~0 cx/mês,Cerveja|Cerveja 600,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
-1178545,Bahrem Bar,Outros Canais,G3,G3.1,312,Grande,,R$ 31.943,~187 cx/mês,Zero|Monster|Cerveja|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,,,0,0,SIM,Ter - Qui,
+1178545,Bahrem Bar,Outros Canais,G3,G3.1,312,Grande,,R$ 31.943,~187 cx/mês,Zero|Monster|Cerveja|Eisenbahn|ARTD,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Ter - Qui,
 1178565,Restaurante Fogao Caipira,Restaurante,RV,RV.1,R16,Sem compra (3m),0,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Qui,
 1178566,Comida Caseira,Restaurante,RV,RV.2,R24,Base ampla — potencial,13,R$ 705,~4 cx/mês,Coca 2L|Cerveja|Cerveja 600,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qua,Média
 1178570,Espetinho Da Dil,Outros Canais,AP,AP.2,527,Médio — a desenvolver,,R$ 7.268,~51 cx/mês,Zero,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
@@ -13866,7 +13866,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1183047,Empório Familia,Mercearia,AN,AN.2,A27,Fortaleza de cobertura,0,R$ 679,~5 cx/mês,Zero|Coca 2L|Kapo|Cerveja|Eisenbahn|ARTD,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Ter,Alta
 1183051,Pizza E Pizza,Restaurante,PA,PA.2,P21,Fortaleza de cobertura,87,R$ 1.188,~10 cx/mês,Zero|Coca 2L|Kapo|Cerveja|Cerveja 600|Eisenbahn|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Ter,Alta
 1183054,Supermercado Estrela,As 1-4,MO,MO.1,M11,Base ampla — potencial,4,R$ 907,~9 cx/mês,Zero|Coca 2L,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
-1183055,Vau De Jaboque Rest. Pizzaria,Restaurante,MO,MO.2,M22,Médio — desenvolvido,87,R$ 6.358,~27 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Cerveja 600|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
+1183055,Vau De Jaboque Rest. Pizzaria,Restaurante,MO,MO.2,M22,Médio — desenvolvido,87,R$ 6.358,~27 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Cerveja 600|ARTD,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Média
 1183056,Pesq Pag Gameleira,Outros Canais,MO,MO.1,M11,Base ampla — potencial,,R$ 4.746,~18 cx/mês,Zero|Coca 2L|Cerveja|Cerveja 600,Não,Não,1ª compra pendente,Média,,0,0,NAO,Sex,Média
 1183060,Saideira Dist,Adegas,MO,MO.1,M14,Grande,,R$ 25.699,~213 cx/mês,Coca 2L|Kapo|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
 1183061,Farmacia Regional,Outros Canais,GU,GU.1,G14,Fortaleza de cobertura,,R$ 1.973,~19 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,
@@ -14056,7 +14056,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1184232,Supermercado Sao Sebastiao,As 1-4,G1,G1.1,112,Médio — desenvolvido,22,R$ 6.927,~51 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Sabores|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,Média
 1184234,Lounge Salon,Outros Canais,G1,G1.2,124,Fortaleza de cobertura,,R$ 1.194,~11 cx/mês,Zero|Kapo|Powerade|Monster|Cerveja|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
 1184235,Supermercado Faicalville,As 1-4,G1,G1.2,123,Grande conta,100,R$ 49.444,~507 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Não,Recompra a reativar,,,0,0,SIM,Sex,
-1184248,Salgado Do Zezao,Lanchonete,IT,IT.1,I12,Fortaleza de cobertura,100,R$ 2.761,~19 cx/mês,Zero|Kapo|Powerade,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qui,Alta
+1184248,Salgado Do Zezao,Lanchonete,IT,IT.1,I12,Fortaleza de cobertura,100,R$ 2.761,~19 cx/mês,Zero|Kapo|Powerade,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Alta
 1184254,Master Burguer,Lanchonete,AP,AP.2,521,Fortaleza de cobertura,80,R$ 718,~7 cx/mês,Zero|Coca 2L|Sabores,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qua,Alta
 1184256,Lanchonete E Conv Jaraguá,Lj. Conveniências,RI,RI.2,C25,Médio — desenvolvido,,R$ 19.201,~129 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Ter,Média
 1184257,Trem Bão É Coisa Boa,Lanchonete,UR,UR.2,U22,Médio — desenvolvido,87,R$ 8.400,~53 cx/mês,Zero|Coca 2L|Kapo|Powerade|Sabores|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
@@ -14816,7 +14816,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1188412,Buteco Do Gugu,Boteco,GU,GU.2,G22,Médio — desenvolvido,92,R$ 10.695,~75 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
 1188414,Bar Do Noè,Boteco,RI,RI.1,C16,Fortaleza de cobertura,75,R$ 1.382,~10 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Cerveja 600|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
 1188417,Mania Açai,Lanchonete,G2,G2.1,215,Sem compra (3m),0,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Seg,
-1188428,Pamonha Da Vania,Lanchonete,PA,PA.1,P13,Fortaleza de cobertura,87,R$ 1.547,~15 cx/mês,Zero|Kapo|Powerade|Cerveja,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
+1188428,Pamonha Da Vania,Lanchonete,PA,PA.1,P13,Fortaleza de cobertura,87,R$ 1.547,~15 cx/mês,Zero|Kapo|Powerade|Cerveja,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Alta
 1188436,Emporio Aruanã,Adegas,AP,AP.3,531,Fortaleza de cobertura,,R$ 4.847,~44 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
 1188438,Karoline Bebidas.Vo,Adegas,AP,AP.2,528,Fortaleza de cobertura,,R$ 5.385,~39 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,
 1188455,Josa Bar & Distribuidora,Adegas,AP,AP.3,537,Fortaleza de cobertura,,R$ 1.456,~8 cx/mês,Zero|Coca 2L|Cerveja|Sabores|Eisenbahn,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qua,Alta
@@ -14854,7 +14854,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1188574,Supermercado Lana,As 1-4,AP,AP.2,522,Médio — desenvolvido,44,R$ 7.038,~48 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Sabores|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Ter,Média
 1188581,Coffe Break,Lanchonete,DI,DI.1,D11,Fortaleza de cobertura,93,R$ 5.635,~41 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,Alta
 1188582,Cluber 92,Adegas,PO,PO.1,O17,Base ampla — potencial,,R$ 4.181,~20 cx/mês,Zero,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
-1188591,Emporio Colonna,Lj. Conveniências,SL,SL.1,S16,Fortaleza de cobertura,,R$ 3.005,~28 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Eisenbahn,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
+1188591,Emporio Colonna,Lj. Conveniências,SL,SL.1,S16,Fortaleza de cobertura,,R$ 3.005,~28 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Eisenbahn,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Alta
 1188596,Flavios Tatu,Outros Canais,UR,UR.2,U21,Base ampla — potencial,,R$ 5.547,~30 cx/mês,Zero|Coca 2L|Cerveja|Cerveja 600,Não,Não,1ª compra pendente,Média,,0,0,NAO,Ter,Média
 1188605,La Panetteria,Padarias,MO,MO.2,M22,Médio — a desenvolver,19,R$ 8.586,~45 cx/mês,Zero|Kapo,Sim,Não,1ª compra pendente,,,0,0,SIM,Seg,
 1188614,Panificadora Pão Quentinho,Padarias,AP,AP.2,524,Base ampla — potencial,21,R$ 1.090,~6 cx/mês,Zero|Coca 2L|Kapo|Monster,Sim,Não,Recompra a reativar,,,0,0,SIM,Ter,
@@ -15003,7 +15003,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1189322,Pastelaria Kipastel,Lanchonete,G2,G2.1,211,Base ampla — potencial,33,R$ 779,~6 cx/mês,Coca 2L|Cerveja|Cerveja 600|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg,Média
 1189327,Jardel Praça Alimen,Restaurante,MO,MO.2,M22,Grande conta,93,R$ 100.867,~397 cx/mês,Zero|Coca 2L|Kapo|Cerveja|Cerveja 600|Sabores,Sim,Não,Recompra a reativar,,,0,0,SIM,Seg,
 1189335,Churras Rodeio,Restaurante,IT,IT.2,I22,Fortaleza de cobertura,73,R$ 4.041,~24 cx/mês,Zero|Kapo|Powerade,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Ter,Alta
-1189347,Super Opcao,As 1-4,G2,G2.1,217,Fortaleza de cobertura,15,R$ 3.571,~30 cx/mês,Zero|Coca 2L|Monster|Cerveja|ARTD,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qui,Alta
+1189347,Super Opcao,As 1-4,G2,G2.1,217,Fortaleza de cobertura,15,R$ 3.571,~30 cx/mês,Zero|Coca 2L|Monster|Cerveja|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Alta
 1189355,Mercearia E Dist Caneta Azul,Adegas,G2,G2.1,213,Médio — desenvolvido,,R$ 7.307,~55 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
 1189380,Empório Burguer,Outros Canais,DI,DI.1,D13,Fortaleza de cobertura,,R$ 4.989,~39 cx/mês,Zero|Coca 2L|Monster|Cerveja|Cerveja 600|ARTD,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Sex,Alta
 1189384,Supermercado Dutico,As 1-4,RI,RI.1,C11,Base ampla — cesta mínima,0,R$ 1.847,~10 cx/mês,Coca 2L|Kapo,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg,Média
@@ -15015,7 +15015,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1189421,Império Bola 8,Boteco,G1,G1.2,127,Base ampla — cesta mínima,0,R$ 490,~6 cx/mês,Kapo|Monster,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qui,Média
 1189423,Mf Distribuidora,Adegas,PA,PA.2,P24,Fortaleza de cobertura,,R$ 5.679,~43 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
 1189429,Padaria Carioca,Padarias,AN,AN.2,A23,Base ampla — potencial,29,R$ 1.068,~14 cx/mês,Zero|Kapo|Monster,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,
-1189433,Kasol Casa De Carne E Conveniencia,As 1-4,PA,PA.3,P33,Médio — desenvolvido,89,R$ 15.877,~117 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qui,Média
+1189433,Kasol Casa De Carne E Conveniencia,As 1-4,PA,PA.3,P33,Médio — desenvolvido,89,R$ 15.877,~117 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Média
 1189436,Drogaria Jardim Atlantico,Outros Canais,G1,G1.2,125,Base ampla — cesta mínima,,R$ 606,~7 cx/mês,Zero|Monster,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Qua,Média
 1189445,Restaurante Uirapuru,Restaurante,UR,UR.2,U24,Fortaleza de cobertura,87,R$ 5.385,~43 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Qui,Alta
 1189459,Fit In Box,Outros Canais,G3,G3.2,325,Base ampla — potencial,,R$ 1.480,~14 cx/mês,Zero|Cerveja|ARTD,Sim,Não,Recompra a reativar,,,0,0,SIM,Qua,
@@ -15806,7 +15806,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1193596,Mercearia Madrid,Adegas,G1,G1.2,123,Grande,,R$ 41.648,~409 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
 1193608,Adega Rei Das Bebidas,Adegas,GU,GU.1,G13,Grande,,R$ 33.988,~251 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
 1193611,Boa Vista Park Hotel,Outros Canais,RI,RI.2,C24,Base ampla — potencial,,R$ 5.405,~69 cx/mês,Zero|Powerade|Monster|Cerveja,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Ter,
-1193626,Cozinha Da Gil,Restaurante,RV,RV.1,R15,Fortaleza de cobertura,60,R$ 2.865,~14 cx/mês,Zero|Powerade|Monster|Cerveja|Cerveja 600|ARTD,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qui,Alta
+1193626,Cozinha Da Gil,Restaurante,RV,RV.1,R15,Fortaleza de cobertura,60,R$ 2.865,~14 cx/mês,Zero|Powerade|Monster|Cerveja|Cerveja 600|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Alta
 1193634,Supermercado Big Bom,As 1-4,AP,AP.2,523,Base ampla — potencial,11,R$ 1.224,~9 cx/mês,Zero|Coca 2L|Kapo|Cerveja,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,Média
 1193658,Distribuidora E Convenien Caixaça,Adegas,DI,DI.1,D14,Fortaleza de cobertura,,R$ 5.637,~31 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Sex,Alta
 1193659,Ph Bar E Restaurante,Boteco,RI,RI.2,C23,Fortaleza de cobertura,67,R$ 2.815,~17 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Eisenbahn|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Sex,Alta
@@ -16432,7 +16432,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1196619,Cafeteria E Lanchonete Quero Mais,Lanchonete,GU,GU.1,G16,Médio — desenvolvido,93,R$ 6.021,~39 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
 1196621,Emporio E Dist De Bebidas,Adegas,AN,AN.1,A16,Fortaleza de cobertura,,R$ 1.132,~10 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
 1196622,Restaurante Chico De Sa,Restaurante,AN,AN.3,A36,Médio — desenvolvido,87,R$ 16.094,~155 cx/mês,Zero|Coca 2L|Powerade|Cerveja|Eisenbahn|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
-1196634,Super Ge,As 1-4,IT,IT.2,I25,Médio — desenvolvido,22,R$ 8.119,~72 cx/mês,Kapo|Powerade|Monster|Cerveja|ARTD,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Qui,Média
+1196634,Super Ge,As 1-4,IT,IT.2,I25,Médio — desenvolvido,22,R$ 8.119,~72 cx/mês,Kapo|Powerade|Monster|Cerveja|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Média
 1196637,Berlandas Gastrobar,Boteco,UR,UR.1,U13,Médio — a desenvolver,33,R$ 9.801,~44 cx/mês,Zero|Monster|Cerveja|Cerveja 600,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
 1196638,Bar Do Mauro,Boteco,UR,UR.2,U24,Fortaleza de cobertura,75,R$ 1.840,~11 cx/mês,Zero|Coca 2L|Monster|Cerveja|Cerveja 600,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Ter,Alta
 1196641,Restaurante E Lanch Do João Pinh,Restaurante,PO,PO.1,O18,Médio — desenvolvido,53,R$ 7.123,~33 cx/mês,Zero|Coca 2L|Powerade|Cerveja|Cerveja 600,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qui,Média
@@ -16609,7 +16609,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1197409,Restaurante Avenida,Restaurante,RV,RV.2,R23,Médio — desenvolvido,100,R$ 9.111,~63 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,Média
 1197412,Super Prattico,As 1-4,SL,SL.1,S15,Médio — desenvolvido,37,R$ 6.822,~65 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,Média
 1197417,Planeta Tropical Beer,Adegas,AP,AP.2,525,Médio — desenvolvido,,R$ 12.082,~105 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
-1197422,Pauli Bolos E Doces,Outros Canais,G1,G1.1,116,Médio — a desenvolver,,R$ 6.947,~57 cx/mês,Zero|Kapo|Sabores,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1197422,Pauli Bolos E Doces,Outros Canais,G1,G1.1,116,Médio — a desenvolver,,R$ 6.947,~57 cx/mês,Zero|Kapo|Sabores,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1197423,Supermercado Cavalcante,As 1-4,PA,PA.3,P36,Fortaleza de cobertura,33,R$ 3.731,~26 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qui,Alta
 1197424,Mercearia Avenida,As 1-4,G1,G1.1,113,Grande conta,37,R$ 57.222,~672 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
 1197425,Hamburgueria Brutus Burger,Outros Canais,PA,PA.3,P34,Médio — desenvolvido,,R$ 6.825,~44 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Sabores|ARTD,Sim,Não,1ª compra pendente,,,0,0,SIM,Qui,
@@ -18122,7 +18122,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1203339,Rota Do Acai,Outros Canais,RV,RV.2,R24,Sem compra (3m),,R$ 0,~0 cx/mês,,Sim,Não,1ª compra pendente,,,0,0,SIM,Seg,
 1203343,Zé Bebidas,Adegas,AP,AP.2,523,Sem compra (3m),,R$ 0,~0 cx/mês,,Sim,Não,1ª compra pendente,,,0,0,SIM,Qui,
 1203345,El Shaday Sorveteria,Outros Canais,RV,RV.2,R23,Fortaleza de cobertura,,R$ 1.915,~16 cx/mês,Coca 2L|Kapo|Cerveja|Cerveja 600|Sabores,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Qua,Alta
-1203355,Conceitos Salgados,Lanchonete,PA,PA.3,P33,Fortaleza de cobertura,87,R$ 3.003,~21 cx/mês,Zero|Kapo|Cerveja,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qui,Alta
+1203355,Conceitos Salgados,Lanchonete,PA,PA.3,P33,Fortaleza de cobertura,87,R$ 3.003,~21 cx/mês,Zero|Kapo|Cerveja,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Alta
 1203360,Pousada E Restaurante Mairi,Restaurante,MO,MO.1,M15,Base ampla — cesta mínima,33,R$ 312,~3 cx/mês,Zero,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Ter,Média
 1203365,Espeto Do Chefe,Boteco,MO,MO.2,M26,Médio — desenvolvido,83,R$ 18.823,~59 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|ARTD,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Seg,Média
 1203368,Mil Distribuidora,Adegas,G2,G2.1,215,Base ampla — potencial,,R$ 1.290,~11 cx/mês,Zero|Coca 2L|Monster|Cerveja,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Seg,Média
@@ -18182,7 +18182,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1203566,Casa De Carne Suiça,Mercearia,UR,UR.2,U23,Fortaleza de cobertura,50,R$ 5.410,~37 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Qua,Alta
 1203570,Pao Da Vida,Padarias,AN,AN.1,A13,Fortaleza de cobertura,57,R$ 3.065,~26 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Sabores,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Seg,Alta
 1203572,Frutos De Goiás,Outros Canais,UR,UR.1,U12,Base ampla — potencial,,R$ 1.077,~14 cx/mês,Zero|Powerade|Monster|Cerveja,Sim,Não,1ª compra pendente,,,0,0,SIM,Seg,
-1203588,Super 3 Amores,As 1-4,AP,AP.2,526,Grande,97,R$ 22.454,~191 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Não,Não,1ª compra pendente,,,0,0,NAO,Qui,
+1203588,Super 3 Amores,As 1-4,AP,AP.2,526,Grande,97,R$ 22.454,~191 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,
 1203596,Lanchonete Imperio Do Sabor,Lanchonete,G3,G3.1,312,Médio — desenvolvido,80,R$ 6.691,~69 cx/mês,Zero|Cerveja|Sabores,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Seg - Qua,
 1203601,Churrasquinho File De Boi,Outros Canais,AN,AN.1,A16,Fortaleza de cobertura,,R$ 2.081,~12 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Ter,Alta
 1203605,Modelos Mercearia,As 1-4,RI,RI.2,C25,Fortaleza de cobertura,78,R$ 5.622,~45 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,Alta
@@ -19471,7 +19471,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1208049,Nativa Distribuidora De Agua Minera,Adegas,AP,AP.3,531,Base ampla — potencial,,R$ 1.769,~33 cx/mês,,Não,Não,1ª compra pendente,Média,,0,0,NAO,Ter,Média
 1208051,Komiketo Av Milão,Restaurante,G3,G3.2,321,Médio — desenvolvido,87,R$ 6.291,~58 cx/mês,Zero|Coca 2L|Cerveja|Eisenbahn,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Ter,
 1208052,Prime Bebidas,Adegas,G3,G3.1,312,Fortaleza de cobertura,,R$ 3.489,~33 cx/mês,Zero|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Seg - Qua,Alta
-1208053,Restaurante Churrasco & Cia,Restaurante,G2,G2.2,222,Médio — desenvolvido,100,R$ 8.699,~56 cx/mês,Zero|Coca 2L|Sabores,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
+1208053,Restaurante Churrasco & Cia,Restaurante,G2,G2.2,222,Médio — desenvolvido,100,R$ 8.699,~56 cx/mês,Zero|Coca 2L|Sabores,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qui,Média
 1208054,Luar Bar E Restaurante,Restaurante,AP,AP.3,532,Médio — desenvolvido,100,R$ 7.313,~52 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Cerveja 600,Sim,Não,1ª compra pendente,,,0,0,SIM,Sex,
 1208059,Mercearia,As 1-4,RV,RV.2,R23,Grande,26,R$ 24.735,~259 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,,,0,0,SIM,Ter,
 1208061,Point Do Narguile,Adegas,RV,RV.1,R13,Base ampla — potencial,,R$ 1.220,~12 cx/mês,Monster,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qua,Média
@@ -19726,7 +19726,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1208806,Frutos Do Goias,Outros Canais,PA,PA.2,P21,Base ampla — potencial,,R$ 869,~7 cx/mês,Zero|Cerveja,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
 1208816,Estação Do Salgados,Lanchonete,AP,AP.2,523,Fortaleza de cobertura,87,R$ 841,~11 cx/mês,Zero|Coca 2L|Kapo|Powerade,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Seg,Alta
 1208820,Empório W&S,Mercearia,G2,G2.1,216,Fortaleza de cobertura,0,R$ 517,~6 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,
-1208831,Drogaria Proverbios,Outros Canais,G1,G1.1,116,Fortaleza de cobertura,,R$ 4.736,~51 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|ARTD,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1208831,Drogaria Proverbios,Outros Canais,G1,G1.1,116,Fortaleza de cobertura,,R$ 4.736,~51 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1208834,Drogaria Social,Outros Canais,G1,G1.2,124,Base ampla — potencial,,R$ 2.835,~29 cx/mês,Zero|Powerade|Monster,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,
 1208836,Maria Cleide Lanchonete,Lanchonete,AP,AP.2,527,Fortaleza de cobertura,93,R$ 1.660,~17 cx/mês,Zero|Coca 2L|Monster|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
 1208848,Studio K,Outros Canais,UR,UR.2,U24,Base ampla — cesta mínima,,R$ 864,~8 cx/mês,Powerade|Monster,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,
@@ -20173,7 +20173,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1210233,Lanchonete Du Cheff 2,Lanchonete,G2,G2.1,211,Base ampla — potencial,53,R$ 2.323,~13 cx/mês,Zero|Coca 2L|Sabores,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
 1210234,Churrasquinho Do Vicente,Outros Canais,GU,GU.1,G12,Médio — desenvolvido,,R$ 11.528,~106 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Eisenbahn|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg,Média
 1210235,Sapao Bebidas,Adegas,SL,SL.1,S15,Base ampla — cesta mínima,,R$ 682,~5 cx/mês,Cerveja|Cerveja 600,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
-1210238,Delicias Da Verinha,Padarias,G2,G2.1,216,Base ampla — potencial,33,R$ 2.717,~23 cx/mês,Zero|Coca 2L|Monster,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Qui,Média
+1210238,Delicias Da Verinha,Padarias,G2,G2.1,216,Base ampla — potencial,33,R$ 2.717,~23 cx/mês,Zero|Coca 2L|Monster,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Média
 1210241,Gelo Do Gaucho,Adegas,PA,PA.3,P34,Base ampla — cesta mínima,,R$ 1.908,~22 cx/mês,Coca 2L|ARTD,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Qua,Média
 1210244,Super Mais Mercado,As 1-4,RI,RI.2,C23,Grande,100,R$ 24.817,~224 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg - Qui,
 1210249,Jd Mini Mercado,As 1-4,SL,SL.1,S14,Fortaleza de cobertura,19,R$ 1.192,~15 cx/mês,Coca 2L|Kapo|Powerade|Monster|Cerveja,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
@@ -20424,7 +20424,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1211083,Mercearia Abadia,As 1-4,G1,G1.2,121,Fortaleza de cobertura,4,R$ 1.738,~14 cx/mês,Zero|Coca 2L|Monster|Cerveja|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,Alta
 1211084,Supermercado Panelão,As 1-4,G1,G1.2,127,Sem compra (3m),0,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Qua,
 1211085,Dist. Hoje Pode,Adegas,RI,RI.2,C24,Grande conta,,R$ 62.661,~567 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
-1211089,Mercearia Buriti,As 1-4,RI,RI.1,C11,Médio — desenvolvido,70,R$ 17.185,~202 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Sabores,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1211089,Mercearia Buriti,As 1-4,RI,RI.1,C11,Médio — desenvolvido,70,R$ 17.185,~202 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Sabores,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1211090,Distribuidora Continental,Adegas,AP,AP.2,524,Fortaleza de cobertura,,R$ 1.653,~14 cx/mês,Coca 2L|Powerade|Monster|Cerveja|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,Alta
 1211094,Mercado Medeiros,As 1-4,PA,PA.1,P14,Grande,93,R$ 22.696,~168 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,
 1211099,Empório Tropical,Adegas,G1,G1.1,114,Fortaleza de cobertura,,R$ 5.586,~59 cx/mês,Zero|Coca 2L|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Sex,Alta
@@ -21429,7 +21429,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1214123,Panificadora Saborosa,Padarias,RV,RV.1,R15,Médio — desenvolvido,62,R$ 10.552,~83 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Ter,Média
 1214132,Legacy Barbearia,Outros Canais,G1,G1.1,117,Base ampla — potencial,,R$ 302,~2 cx/mês,Zero|Cerveja|Cerveja 600|Eisenbahn,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Qua,Média
 1214143,Emporio T 63,Adegas,G3,G3.1,311,Grande,,R$ 22.695,~189 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg - Qua,
-1214145,Empório Martins,Adegas,G1,G1.2,121,Fortaleza de cobertura,,R$ 3.953,~31 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
+1214145,Empório Martins,Adegas,G1,G1.2,121,Fortaleza de cobertura,,R$ 3.953,~31 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn|ARTD,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Alta
 1214148,Emporio Top Beer,Adegas,AP,AP.3,536,Base ampla — potencial,,R$ 2.588,~20 cx/mês,Zero|Coca 2L|Kapo|Cerveja,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
 1214149,E.C.J Atacadista,Adegas,AP,AP.2,527,Médio — desenvolvido,,R$ 10.560,~70 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Sex,Média
 1214157,Snooker Aruanã,Adegas,AP,AP.3,532,Fortaleza de cobertura,,R$ 1.510,~9 cx/mês,Zero|Coca 2L|Cerveja|Cerveja 600|Eisenbahn,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
@@ -21487,7 +21487,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1214322,Drogaria Neto,Outros Canais,G1,G1.1,117,Fortaleza de cobertura,,R$ 1.715,~18 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
 1214324,Alo Gelada Distribuidora,Adegas,G1,G1.2,126,Fortaleza de cobertura,,R$ 5.650,~51 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
 1214327,Jc Distribuidora,Adegas,AP,AP.3,537,Fortaleza de cobertura,,R$ 2.539,~18 cx/mês,Zero|Coca 2L|Cerveja|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qua,Alta
-1214328,Adega Das Bebidas,Adegas,PA,PA.3,P33,Médio — desenvolvido,,R$ 20.818,~155 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Sabores|Eisenbahn,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Qui,Média
+1214328,Adega Das Bebidas,Adegas,PA,PA.3,P33,Médio — desenvolvido,,R$ 20.818,~155 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Sabores|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Média
 1214331,Distribuidora Ra,Adegas,DI,DI.1,D15,Fortaleza de cobertura,,R$ 3.139,~23 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Sabores,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,Alta
 1214332,Distribuidora E Lanchonete Vip,Lj. Conveniências,AN,AN.3,A33,Médio — desenvolvido,,R$ 6.446,~43 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
 1214335,Pizzarella Pizzaria,Restaurante,RV,RV.2,R22,Fortaleza de cobertura,47,R$ 2.863,~24 cx/mês,Zero|Coca 2L|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Sex,Alta
@@ -21563,7 +21563,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1214487,Emporio E Petiscaria La Rose,Adegas,G2,G2.2,226,Fortaleza de cobertura,,R$ 4.961,~38 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Sabores,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
 1214488,Distribuidora Souza,Adegas,AP,AP.2,527,Base ampla — potencial,,R$ 2.829,~24 cx/mês,Coca 2L|Kapo|Monster|Cerveja,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,
 1214490,Celia Pizzas,Outros Canais,UR,UR.2,U25,Médio — desenvolvido,,R$ 10.554,~64 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Sabores,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,Média
-1214492,Restaurante E Panificadora Cuca,Restaurante,AP,AP.2,525,Fortaleza de cobertura,80,R$ 4.324,~28 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|ARTD,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qui,Alta
+1214492,Restaurante E Panificadora Cuca,Restaurante,AP,AP.2,525,Fortaleza de cobertura,80,R$ 4.324,~28 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Alta
 1214494,Distribuidora De Bebidas Jacaranda,Adegas,PA,PA.3,P35,Grande,,R$ 23.485,~161 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
 1214499,Shake Mania,Outros Canais,RI,RI.2,C22,Base ampla — potencial,,R$ 999,~13 cx/mês,Zero|Kapo,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
 1214500,Sacolão Do Povo,As 1-4,AN,AN.3,A33,Grande conta,86,R$ 61.283,~631 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg - Qui,
@@ -22325,7 +22325,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1216399,Academia Bella Rico Fitness,Outros Canais,G1,G1.1,112,Base ampla — cesta mínima,,R$ 539,~7 cx/mês,Powerade,Sim,Não,1ª compra pendente,,,0,0,SIM,Qua,
 1216400,Temperart Comidaria,Outros Canais,G1,G1.1,116,Fortaleza de cobertura,,R$ 4.262,~34 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qua,
 1216401,Outbeco Republica,Restaurante,G3,G3.1,317,Médio — desenvolvido,100,R$ 9.061,~91 cx/mês,Zero|Powerade,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua - Sex,
-1216402,Savana Distribuidora De Bebidas,Adegas,RI,RI.2,C23,Base ampla — potencial,,R$ 1.610,~13 cx/mês,Coca 2L|Cerveja|Cerveja 600,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1216402,Savana Distribuidora De Bebidas,Adegas,RI,RI.2,C23,Base ampla — potencial,,R$ 1.610,~13 cx/mês,Coca 2L|Cerveja|Cerveja 600,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1216403,Rei Do Acai,Outros Canais,GU,GU.2,G23,Fortaleza de cobertura,,R$ 2.423,~18 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Sabores,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Qua,Alta
 1216405,Panif São Lucas,Padarias,UR,UR.1,U12,Médio — desenvolvido,98,R$ 13.421,~106 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Sabores|ARTD,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qui,
 1216407,Supermercado Mangueirao,As 1-4,G1,G1.2,125,Grande,67,R$ 23.406,~185 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,
@@ -22745,7 +22745,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1217413,Restaurante Pão De Queijo,Restaurante,RI,RI.1,C12,Grande,100,R$ 36.039,~246 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,
 1217414,Distribuidora Resenha Dos Amigos,As 1-4,RI,RI.1,C12,Médio — desenvolvido,33,R$ 19.469,~172 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Eisenbahn,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qua,
 1217417,J E Caseirinhos Salgados E Doces,Lanchonete,PA,PA.1,P15,Médio — desenvolvido,100,R$ 9.239,~77 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
-1217420,Mercearia Sales,Mercearia,MO,MO.2,M22,Fortaleza de cobertura,12,R$ 1.138,~11 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|ARTD,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
+1217420,Mercearia Sales,Mercearia,MO,MO.2,M22,Fortaleza de cobertura,12,R$ 1.138,~11 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|ARTD,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Alta
 1217422,Emporio Master Carnes,Mercearia,G1,G1.1,116,Fortaleza de cobertura,25,R$ 4.178,~32 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,,,0,0,SIM,Seg,
 1217423,Comercial São Lucas,As 1-4,AN,AN.2,A21,Fortaleza de cobertura,48,R$ 2.464,~18 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Sabores|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Ter,Alta
 1217426,Distribuidora Progresso,Adegas,GU,GU.2,G24,Fortaleza de cobertura,,R$ 3.668,~24 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Eisenbahn|ARTD,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qui,Alta
@@ -22874,7 +22874,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1217745,X-Piri,Lanchonete,AN,AN.3,A36,Médio — desenvolvido,93,R$ 10.597,~84 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Sabores,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg,Média
 1217750,Jantinha Do Kleyber,Outros Canais,G1,G1.1,112,Base ampla — potencial,,R$ 3.199,~19 cx/mês,Zero|Cerveja|Sabores|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
 1217751,Mela Mão Sanduicheria,Outros Canais,G2,G2.2,222,Base ampla — cesta mínima,,R$ 1.690,~10 cx/mês,,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Sex,Média
-1217752,Empório Marques,Adegas,G1,G1.2,123,Novo na base,,sem histórico,,,Sim,Não,1ª compra pendente,Média,"Cliente novo na base, sem histórico de 3 meses",0,0,SIM,Qui,Média
+1217752,Empório Marques,Adegas,G1,G1.2,123,Novo na base,,sem histórico,,,Sim,Sim,1ª compra feita este mês,—,"Cliente novo na base, sem histórico de 3 meses",0,1,SIM,Qui,Média
 1217754,Echope Setor Oeste,Adegas,G3,G3.2,322,Grande,,R$ 21.019,~178 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
 1217755,Pizzaria E Sorv Du Chef,Restaurante,AN,AN.3,A33,Base ampla — potencial,13,R$ 1.080,~7 cx/mês,Zero|Coca 2L|Kapo|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
 1217758,Thunders Beer Dist,Adegas,SL,SL.2,S22,Fortaleza de cobertura,,R$ 1.747,~14 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
@@ -22896,7 +22896,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1217791,Supermercado Mendammell,As 1-4,DI,DI.1,D13,Médio — desenvolvido,96,R$ 11.204,~100 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Sabores,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,
 1217794,Caseirinho Da Andreia,Restaurante,G2,G2.2,226,Base ampla — potencial,47,R$ 2.194,~14 cx/mês,Zero|Coca 2L,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,Média
 1217796,Aero Bebidas,Adegas,PA,PA.2,P21,Grande conta,,R$ 55.768,~579 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Não,1ª compra pendente,,,0,0,SIM,Sex,
-1217798,Lanchonete E Rest Deus E Fiel,Lanchonete,G2,G2.1,217,Fortaleza de cobertura,60,R$ 869,~8 cx/mês,Zero|Coca 2L,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
+1217798,Lanchonete E Rest Deus E Fiel,Lanchonete,G2,G2.1,217,Fortaleza de cobertura,60,R$ 869,~8 cx/mês,Zero|Coca 2L,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Alta
 1217799,Allpha Beer Lanc E Lava Jato,Lanchonete,AP,AP.3,533,Base ampla — cesta mínima,7,R$ 295,~2 cx/mês,,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Sex,Média
 1217800,Contato Celular,Outros Canais,UR,UR.2,U21,Fortaleza de cobertura,,R$ 1.498,~11 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Seg,Alta
 1217802,Rei Dos Salgados,Lanchonete,IT,IT.2,I25,Base ampla — cesta mínima,40,R$ 1.107,~7 cx/mês,Zero,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg,Média
@@ -23125,7 +23125,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1218329,Adega Do Chefao,Adegas,RI,RI.2,C27,Base ampla — cesta mínima,,R$ 3.018,~17 cx/mês,,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
 1218331,Duna Beach Club,Outros Canais,SL,SL.1,S13,Médio — desenvolvido,,R$ 14.157,~137 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,
 1218334,Dom Alfa Barbearia,Outros Canais,MO,MO.2,M24,Base ampla — cesta mínima,,R$ 189,~1 cx/mês,Zero|Monster,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg,Média
-1218338,Agro Porto,Adegas,DI,DI.1,D13,Fortaleza de cobertura,,R$ 4.573,~34 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qui,Alta
+1218338,Agro Porto,Adegas,DI,DI.1,D13,Fortaleza de cobertura,,R$ 4.573,~34 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,Alta
 1218339,Rede Super,As 1-4,IT,IT.2,I24,Novo na base,,sem histórico,,,Sim,Sim,1ª compra feita este mês,—,"Cliente novo na base, sem histórico de 3 meses",1,0,SIM,Qui,Média
 1218341,Emporio Casa Do Cafe,Lanchonete,RV,RV.1,R12,Base ampla — potencial,0,R$ 477,~7 cx/mês,,Sim,Não,Recompra a reativar,Média,,0,0,SIM,Qua,Média
 1218343,Aldeia Bebida Gelada E Tabacaria,Adegas,RV,RV.2,R21,Base ampla — potencial,,R$ 5.516,~61 cx/mês,Kapo|Monster|Cerveja,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,Média
@@ -23945,7 +23945,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1220200,Poty Supermercado,As 1-4,PA,PA.1,P13,Grande,93,R$ 33.118,~299 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,
 1220201,Empório Guedes,Restaurante,G1,G1.2,124,Fortaleza de cobertura,93,R$ 3.364,~17 cx/mês,Zero|Coca 2L|Cerveja|Cerveja 600|Sabores|Eisenbahn,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qui,Alta
 1220202,Bira Ice House,Adegas,IT,IT.2,I24,Fortaleza de cobertura,,R$ 1.370,~13 cx/mês,Coca 2L|Kapo|Powerade|Cerveja|Cerveja 600|Eisenbahn|ARTD,Sim,Não,Recompra a reativar,Alta,,0,0,SIM,Qua,Alta
-1220203,Empório Bm Bebidas,Adegas,G3,G3.2,324,Médio — desenvolvido,,R$ 6.798,~57 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qui,Média
+1220203,Empório Bm Bebidas,Adegas,G3,G3.2,324,Médio — desenvolvido,,R$ 6.798,~57 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Média
 1220204,Deliverys,Adegas,IT,IT.2,I24,Grande,,R$ 30.069,~120 cx/mês,Coca 2L|Kapo|Monster|Cerveja|Cerveja 600|ARTD,Sim,Não,1ª compra pendente,,,0,0,SIM,Qua,
 1220205,Floresta Cozinha Raiz,Outros Canais,G2,G2.2,223,Base ampla — potencial,,R$ 336,~2 cx/mês,Zero,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Qui,Média
 1220207,Tacho Restaurante,Restaurante,IT,IT.2,I25,Base ampla — cesta mínima,53,R$ 1.480,~8 cx/mês,Zero|Cerveja,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
@@ -24021,7 +24021,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1220343,Supermercado Rende Mais +,As 1-4,G2,G2.1,213,Médio — desenvolvido,56,R$ 10.704,~101 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
 1220346,Distribuidora Dos Vidas,Adegas,RI,RI.2,C27,Médio — desenvolvido,,R$ 6.011,~58 cx/mês,Coca 2L|Kapo|Powerade|Cerveja|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,
 1220348,Empório 3a,Adegas,G1,G1.1,113,Base ampla — potencial,,R$ 3.841,~47 cx/mês,Zero|Cerveja,Sim,Não,1ª compra pendente,,,0,0,SIM,Sex,
-1220349,Espetinho Da Família,Lanchonete,UR,UR.1,U15,Base ampla — potencial,40,R$ 2.121,~13 cx/mês,Zero|Coca 2L|Kapo|Monster,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1220349,Espetinho Da Família,Lanchonete,UR,UR.1,U15,Base ampla — potencial,40,R$ 2.121,~13 cx/mês,Zero|Coca 2L|Kapo|Monster,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1220351,Bar E Lanch Parada Certa,Lanchonete,PO,PO.1,O14,Fortaleza de cobertura,80,R$ 2.402,~18 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Cerveja 600|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Qua,Alta
 1220352,Emporio Milao Prime,Mercearia,G3,G3.2,322,Grande conta,17,R$ 91.058,~705 cx/mês,Zero|Coca 2L|Monster|Sabores|ARTD,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Seg,
 1220354,R E R Distribuidora De Bebidas,Adegas,G1,G1.2,125,Médio — desenvolvido,,R$ 9.653,~86 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
@@ -24216,7 +24216,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1220763,Emporio Rr,As 1-4,SL,SL.1,S14,Base ampla — cesta mínima,0,R$ 695,~10 cx/mês,Coca 2L,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,Média
 1220764,Casa Dos Salgados,Lanchonete,DI,DI.1,D14,Sem compra (3m),0,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Qua,
 1220765,Bola 06 Beer,Outros Canais,G3,G3.2,325,Base ampla — potencial,,R$ 4.716,~31 cx/mês,Zero|Coca 2L|Monster|Cerveja,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Seg,Média
-1220769,Distribuidora Do Gordinho,Adegas,AP,AP.2,522,Fortaleza de cobertura,,R$ 1.746,~14 cx/mês,Coca 2L|Monster|Cerveja|Eisenbahn|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Qui,Alta
+1220769,Distribuidora Do Gordinho,Adegas,AP,AP.2,522,Fortaleza de cobertura,,R$ 1.746,~14 cx/mês,Coca 2L|Monster|Cerveja|Eisenbahn|ARTD,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Alta
 1220775,Lanchonete 2000,Lanchonete,SL,SL.2,S23,Fortaleza de cobertura,93,R$ 5.530,~48 cx/mês,Zero|Coca 2L|Powerade|Monster|Cerveja|Sabores,Sim,Não,1ª compra pendente,,,0,0,SIM,Qui,
 1220785,Restaurante Vitrola,Restaurante,G1,G1.2,126,Base ampla — potencial,27,R$ 1.753,~13 cx/mês,Zero|Monster|Cerveja,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
 1220789,La Massa Macarronaria,Outros Canais,AP,AP.3,533,Base ampla — potencial,,R$ 1.711,~12 cx/mês,Zero|Coca 2L|Cerveja,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Seg,Média
@@ -24317,7 +24317,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1220999,Verdurão Os Meninos,As 1-4,G2,G2.2,227,Fortaleza de cobertura,53,R$ 4.257,~38 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,Alta
 1221000,Supermercado Bessa,As 1-4,AN,AN.2,A25,Médio — desenvolvido,15,R$ 7.668,~54 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
 1221001,Adega Monster,Adegas,AP,AP.2,522,Base ampla — potencial,,R$ 492,~5 cx/mês,Coca 2L|Cerveja|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Seg,
-1221006,Mercadinho Paraiso,As 1-4,AN,AN.3,A32,Fortaleza de cobertura,41,R$ 4.166,~32 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1221006,Mercadinho Paraiso,As 1-4,AN,AN.3,A32,Fortaleza de cobertura,41,R$ 4.166,~32 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1221008,Papelaria Graft,Outros Canais,AN,AN.2,A26,Base ampla — potencial,,R$ 3.132,~50 cx/mês,Kapo,Não,Não,1ª compra pendente,Média,,0,0,NAO,Sex,Média
 1221011,Xandy Bebida Gelada,Adegas,RV,RV.2,R22,Fortaleza de cobertura,,R$ 1.991,~16 cx/mês,Coca 2L|Kapo|Monster|Cerveja|ARTD,Sim,Não,1ª compra pendente,,,0,0,SIM,Qui,
 1221012,Dose Dupla,Adegas,RV,RV.2,R21,Base ampla — cesta mínima,,R$ 200,~3 cx/mês,,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qua,Média
@@ -25200,7 +25200,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1222599,Fit Club,Outros Canais,DI,DI.1,D13,Base ampla — potencial,,R$ 2.803,~29 cx/mês,Zero|Kapo|Powerade|Monster,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
 1222602,Big Supermercado,As 1-4,G2,G2.1,215,Médio — desenvolvido,30,R$ 7.713,~59 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,Média
 1222603,Restaurante Por Do Sol,Restaurante,DI,DI.1,D12,Médio — desenvolvido,80,R$ 9.438,~79 cx/mês,Zero|Monster|Cerveja|Eisenbahn,Sim,Não,1ª compra pendente,,,0,0,SIM,Qua,
-1222605,Supermercado Alves,As 1-4,AN,AN.3,A35,Grande,59,R$ 35.727,~372 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1222605,Supermercado Alves,As 1-4,AN,AN.3,A35,Grande,59,R$ 35.727,~372 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1222606,Sup. Bom Preço,Mercearia,MO,MO.1,M12,Médio — desenvolvido,42,R$ 14.707,~110 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Sabores|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
 1222608,Super Grillo,As 1-4,AP,AP.3,535,Fortaleza de cobertura,26,R$ 1.980,~17 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Sex,Alta
 1222611,Sobre Patas,Outros Canais,MO,MO.1,M12,Base ampla — potencial,,R$ 527,~5 cx/mês,Coca 2L|Kapo|Powerade|Monster,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
@@ -25522,7 +25522,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1223196,Burger King Bougainville Shopping,Restaurante,G3,G3.3,T07,Grande,73,R$ 28.760,~275 cx/mês,Zero,Não,Não,1ª compra pendente,,,0,0,NAO,Ter - Qui,
 1223197,Burger King Goiãnia Shopping,Restaurante,G3,G3.3,T07,Grande,53,R$ 41.952,~393 cx/mês,Zero,Não,Não,1ª compra pendente,,,0,0,NAO,Ter - Sex,
 1223198,Mercearia Do Vila,Mercearia,AP,AP.2,527,Base ampla — potencial,8,R$ 518,~4 cx/mês,Coca 2L|Powerade|Monster,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
-1223199,Casa Fleury Empório & Cafe,Lanchonete,G2,G2.2,226,Fortaleza de cobertura,53,R$ 3.574,~22 cx/mês,Zero|Coca 2L|Kapo|Monster|Sabores,Sim,Não,1ª compra pendente,Alta,,0,0,SIM,Qui,Alta
+1223199,Casa Fleury Empório & Cafe,Lanchonete,G2,G2.2,226,Fortaleza de cobertura,53,R$ 3.574,~22 cx/mês,Zero|Coca 2L|Kapo|Monster|Sabores,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Alta
 1223201,Espetinho Do Eltin,Outros Canais,AN,AN.3,A34,Grande,,R$ 28.529,~237 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
 1223202,Bar Goiano,Boteco,G1,G1.1,113,Base ampla — cesta mínima,42,R$ 916,~10 cx/mês,Zero|Cerveja,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Ter,Média
 1223203,Fogão A Lenha E Restaurante,Restaurante,G2,G2.1,213,Médio — desenvolvido,87,R$ 6.121,~48 cx/mês,Zero|Coca 2L|Kapo|Monster|Cerveja|Cerveja 600|Sabores|Eisenbahn|ARTD,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Ter,
@@ -25876,7 +25876,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1223751,Bem Simples Casa De Paes,Padarias,AP,AP.2,521,Sem compra (3m),0,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Sex,
 1223752,Panif Delicias Da Casa,Outros Canais,PO,PO.1,O14,Novo na base,,sem histórico,,,Sim,Sim,1ª compra feita este mês,—,"Cliente novo na base, sem histórico de 3 meses",1,0,SIM,Sex,
 1223754,Casa Do Pao De Queijo,Lanchonete,IT,IT.2,I24,Médio — desenvolvido,80,R$ 10.580,~104 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Sabores,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qua,Média
-1223755,Emporio Casa De Carnes Avenida,As 1-4,G2,G2.1,217,Base ampla — potencial,4,R$ 1.482,~16 cx/mês,Zero|Coca 2L|Cerveja|Eisenbahn,Não,Não,1ª compra pendente,Média,,0,0,NAO,Qui,Média
+1223755,Emporio Casa De Carnes Avenida,As 1-4,G2,G2.1,217,Base ampla — potencial,4,R$ 1.482,~16 cx/mês,Zero|Coca 2L|Cerveja|Eisenbahn,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,Média
 1223756,Mercado Arroba Marketplace,Mercearia,G1,G1.2,127,Base ampla — potencial,0,R$ 300,~3 cx/mês,Coca 2L|Kapo|ARTD,Não,Não,1ª compra pendente,Média,,0,0,NAO,Seg,Média
 1223757,Comida Caseira,Boteco,AP,AP.2,528,Fortaleza de cobertura,92,R$ 5.492,~32 cx/mês,Zero|Coca 2L|Kapo|Powerade|Cerveja|Sabores|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qua,
 1223758,Mercearia D.N,Mercearia,G1,G1.1,116,Base ampla — potencial,29,R$ 1.212,~8 cx/mês,Zero|Coca 2L|Monster|ARTD,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Seg,Média
@@ -25988,7 +25988,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1223949,Emporio E Lanchonete Catedral,Lanchonete,G3,G3.1,314,Base ampla — potencial,40,R$ 3.176,~18 cx/mês,Zero|Coca 2L|Monster|ARTD,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Ter - Qui,Média
 1223952,Mercearia Gs,Mercearia,AP,AP.2,523,Sem compra (3m),0,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Sex,
 1223953,Brasa Grill,Boteco,PA,PA.3,P34,Fortaleza de cobertura,83,R$ 3.036,~22 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Cerveja 600|ARTD,Sim,Não,1ª compra pendente,,,0,0,SIM,Seg,
-1223956,Mana Supermercado,As 1-4,PA,PA.3,P32,Fortaleza de cobertura,30,R$ 2.542,~19 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1223956,Mana Supermercado,As 1-4,PA,PA.3,P32,Fortaleza de cobertura,30,R$ 2.542,~19 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Eisenbahn,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1223957,Espetinho Do Gordin,Outros Canais,AN,AN.3,A34,Base ampla — potencial,,R$ 519,~3 cx/mês,Zero|Cerveja|Cerveja 600,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Ter,Média
 1223958,Sorvitali,Outros Canais,PA,PA.3,P32,Base ampla — potencial,,R$ 1.111,~7 cx/mês,Zero|Coca 2L|Monster,Sim,Não,1ª compra pendente,Média,,0,0,SIM,Seg,Média
 1223959,Sunsaki,Restaurante,G3,G3.2,323,Base ampla — cesta mínima,33,R$ 1.778,~23 cx/mês,Zero,Não,Não,1ª compra pendente,Média,,0,0,NAO,Ter,Média
@@ -26403,7 +26403,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1224610,Br Auto Eletrica,Outros Canais,IT,IT.2,I22,Fortaleza de cobertura,,R$ 1.643,~15 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Sabores|ARTD,Não,Não,1ª compra pendente,Alta,,0,0,NAO,Ter,Alta
 1224611,Conveniência,Lanchonete,AP,AP.2,527,Fortaleza de cobertura,40,R$ 1.626,~11 cx/mês,Zero|Kapo|Powerade|Monster|Sabores,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Qui,Alta
 1224612,Milla Açaiteria,Outros Canais,AP,AP.2,525,Base ampla — potencial,,R$ 1.263,~14 cx/mês,Coca 2L|Kapo|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
-1224613,Rios Supermercado,As 1-4,RV,RV.2,R22,Médio — desenvolvido,67,R$ 13.303,~123 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Não,Recompra a reativar,,,0,0,SIM,Qui,
+1224613,Rios Supermercado,As 1-4,RV,RV.2,R22,Médio — desenvolvido,67,R$ 13.303,~123 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster|Cerveja|Sabores|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,0,1,SIM,Qui,
 1224614,Sortidao Das Embalagens,Mercearia,AP,AP.2,524,Fortaleza de cobertura,12,R$ 1.168,~14 cx/mês,Zero|Coca 2L|Kapo|Powerade|Monster,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,
 1224615,Barbearia Ducheff,Outros Canais,G2,G2.1,217,Fortaleza de cobertura,,R$ 1.027,~9 cx/mês,Zero|Monster|Cerveja|Eisenbahn|ARTD,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Sex,Alta
 1224617,Cozinha & Cia,Restaurante,G1,G1.1,115,Base ampla — potencial,13,R$ 232,~1 cx/mês,Zero,Não,Não,1ª compra pendente,Média,,0,0,NAO,Ter,Média
@@ -26826,7 +26826,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1225202,Panificadora Rigonali,Padarias,AP,AP.2,525,Sem compra (3m),0,R$ 0,~0 cx/mês,,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Sex,
 1225203,Minibox E Distribuidora,Mercearia,PA,PA.3,P31,Sem compra (3m),0,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Ter,
 1225204,Mr. Smoke Tabacaria & Headshop,Outros Canais,AN,AN.3,A36,Sem compra (3m),,R$ 0,~0 cx/mês,,Sim,Sim,Recompra já comprou este mês,—,,1,0,SIM,Ter,
-1225205,Comercial Junior,As 1-4,PA,PA.3,P31,Sem compra (3m),0,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Qui,
+1225205,Comercial Junior,As 1-4,PA,PA.3,P31,Sem compra (3m),0,R$ 0,~0 cx/mês,,Sim,Sim,1ª compra feita este mês,—,,0,1,SIM,Qui,
 1225207,Emporio Jatobar,As 1-4,PA,PA.3,P35,Sem compra (3m),0,R$ 0,~0 cx/mês,,Sim,Não,Recompra a reativar,,,0,0,SIM,Qua,
 1225209,Distribuidora Alves,Adegas,MO,MO.1,M13,Sem compra (3m),,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Ter,
 1225211,Drogaria Vidigal,Outros Canais,G2,G2.1,216,Sem compra (3m),,R$ 0,~0 cx/mês,,Sim,Não,1ª compra pendente,,,0,0,SIM,Seg,
@@ -27224,7 +27224,7 @@ cod,nome,segmento,gc,sv,rota,arquetipo,imp,fat3m,cx_mes,itens,cadastrado,comprou
 1225756,Lanchonete Cantina Sara,Lanchonete,MO,MO.2,M22,Sem compra (3m),0,R$ 0,~0 cx/mês,,Sim,Não,Recompra a reativar,,,0,0,SIM,Ter,
 1225757,Hotel Serra Da Mesa,Outros Canais,UR,UR.1,U13,Sem compra (3m),,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Sex,
 1225758,Casa Das Polpas,Mercearia,UR,UR.1,U12,Sem compra (3m),0,R$ 0,~0 cx/mês,,Sim,Sim,1ª compra feita este mês,—,,1,0,SIM,Qui,
-1225761,Arruda Emporio E Bebidas,Adegas,AP,AP.2,522,Novo na base,,sem histórico,,,Sim,Não,1ª compra pendente,,"Cliente novo na base, sem histórico de 3 meses",0,0,SIM,Qui,
+1225761,Arruda Emporio E Bebidas,Adegas,AP,AP.2,522,Novo na base,,sem histórico,,,Sim,Sim,1ª compra feita este mês,—,"Cliente novo na base, sem histórico de 3 meses",0,1,SIM,Qui,
 1225763,Sorveteria California,Outros Canais,G1,G1.1,115,Sem compra (3m),,R$ 0,~0 cx/mês,,Sim,Não,Recompra a reativar,,,0,0,SIM,Seg,
 1225764,Venda Do Bolinha,Boteco,SL,SL.2,S24,Sem compra (3m),0,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Ter,
 1225765,Trilhas Da Amazônia Aliança,Outros Canais,GU,GU.1,G15,Sem compra (3m),,R$ 0,~0 cx/mês,,Não,Não,1ª compra pendente,,,0,0,NAO,Sex,
