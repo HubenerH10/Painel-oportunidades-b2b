@@ -388,8 +388,7 @@ function render(){
    ["Fortaleza de cobertura, sem app",d.puxfora,"v-red","seguram a cobertura e ainda não têm app","puxfora"]
   ].map(x=>{const on=st.foco&&st.foco.t=="dir"&&st.foco.v==x[4];return `<div class="stat statclick${on?' staton':''}" data-dir="${x[4]}"><div class="lbl">${x[0]}</div><div class="v ${x[2]}">${x[1]}</div><div class="s">${x[3]}</div></div>`;}).join("");
   el("arqbox").innerHTML="";
-  const ir={Forte:0,"Médio":0,Fraco:0,"Sem meta":0};scope.forEach(c=>{ir[impRating(c.imp).l]++;});
-  el("impbox").innerHTML='<div class="sechead">Imperdoáveis · cobertura</div><div class="dgrid" style="margin-bottom:16px">'+[["Forte ≥80%",ir.Forte,"v-ok"],["Médio 50–79%",ir["Médio"],"v-warn"],["Fraco <50%",ir.Fraco,"v-red"],["Sem meta",ir["Sem meta"],"v-tx"]].map(x=>`<div class="stat"><div class="lbl">${x[0]}</div><div class="v ${x[2]}">${x[1]}</div></div>`).join("")+'</div>';
+  el("impbox").innerHTML="";
   // view
   let h="";
   if(multi){
