@@ -330,7 +330,7 @@ function render(){
     const realV=fd?scope.filter(c=>/sim/i.test(c.comprou_mes)).length:mt.real;
     const falta=Math.max(0,metaV-realV);
     const pct=metaV?Math.round(realV/metaV*100):0;
-    const lbl=fd?("Meta do dia · "+st.dias.join(", ")):("Meta app · "+mt.lbl);
+    const lbl=fd?("Meta cobertura do dia · "+st.dias.join(", ")):("Meta cobertura app · "+mt.lbl);
     el("meta").innerHTML=`<div class="metacard">${ring(pct,"var(--red)")}<div class="info"><div class="lbl">${esc(lbl)}</div><div style="font-size:20px;font-weight:800;margin-top:4px">${realV}<span style="color:var(--tx3);font-weight:600">/${metaV}</span></div><div class="sub" style="margin-top:2px">falta <b style="color:var(--red)">${falta}</b> cadastrar + pedir no app</div>${fd?`<div class="muted" style="margin-top:3px">rateio: ${scope.length} de ${geo.length} clientes · meta do mês ${mt.meta}</div>`:""}</div></div>`;
     // pilar 2 — faturamento pelo app
     if(mt.metaF||hasFat()){
