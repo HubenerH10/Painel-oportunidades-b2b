@@ -118,7 +118,7 @@
 <div class="filterbar"><div style="max-width:600px;margin:0 auto"><div class="gcchips" id="gcchips"></div><div class="filters"><select id="fsv"></select><select id="frt"></select></div><div class="filters2"><input id="search" placeholder="Buscar por código (PV) ou nome fantasia"></div><div class="dchips" id="dchips"></div></div></div>
 </div>
 <div class="wrap">
-  <script>const CONFIG={ CLIENTS_CSV:"data/clientes.csv", METAS_CSV:"data/metas.csv", INFO_JSON:"data/atualizado.json", LOGO_URL:"" };</script>
+  <script>const CONFIG={ CLIENTS_CSV:"data/clientes.csv", METAS_CSV:"data/metas.csv", PREMIA_CSV:"data/premia.csv", PREMIA_INFO:"data/premia_info.json", INFO_JSON:"data/atualizado.json", LOGO_URL:"" };</script>
   <div class="crumb" id="crumb"></div>
   <div id="focus"></div>
   <div id="help"></div>
@@ -154,14 +154,18 @@ const SAMPLE={clientes:[
  {cod:"1163190",nome:"Sabor Alternativo",segmento:"Boteco",gc:"G1",sv:"SV.G1.1",rota:"116",arquetipo:"Médio — a desenvolver",movimento:"1ª compra pendente",fat3m:"R$ 4.900",cx_mes:"~4 cx/mês",itens:"Zero|Cerveja",comprou_mes:"Não",cadastrado:"Sim",oport:"Média",imp:"52"},
  {cod:"1196298",nome:"Bar Bonito",segmento:"Boteco",gc:"G2",sv:"SV.G2.1",rota:"214",arquetipo:"Base ampla — potencial",movimento:"Recompra a reativar",fat3m:"R$ 980",cx_mes:"~1 cx/mês",itens:"Zero|Coca 2L",comprou_mes:"Não",cadastrado:"Não",oport:"Média",imp:""},
 ],metas:[{nivel:"GC",chave:"G2",meta:"400"},{nivel:"GC",chave:"G1",meta:"390"},{nivel:"SV",chave:"SV.G2.1",meta:"210"},{nivel:"SV",chave:"SV.G2.2",meta:"190"},{nivel:"SV",chave:"SV.G1.1",meta:"200"},{nivel:"ROTA",chave:"212",meta:"30"},{nivel:"ROTA",chave:"214",meta:"18"},{nivel:"ROTA",chave:"222",meta:"24"},{nivel:"ROTA",chave:"227",meta:"20"},{nivel:"ROTA",chave:"116",meta:"22"}]};
-let CLIENTES=[],METAS=[],DEMO=true;const st={gcs:[],sv:null,rt:null,foco:null,dias:[],lista:false};
+let CLIENTES=[],METAS=[],DEMO=true,PREMIA={},PREMIA_INFO=null;const st={gcs:[],sv:null,rt:null,foco:null,dias:[],lista:false};
 async function fetchCSV(u){const r=await fetch(u+((u.includes("?")?"&":"?")+"t="+Date.now()));return toObjects(parseCSV(await r.text()));}
-async function load(){el("status").textContent="carregando…";try{if(CONFIG.CLIENTS_CSV){CLIENTES=await fetchCSV(CONFIG.CLIENTS_CSV);METAS=CONFIG.METAS_CSV?await fetchCSV(CONFIG.METAS_CSV):[];DEMO=false;}else{CLIENTES=SAMPLE.clientes;METAS=SAMPLE.metas;DEMO=true;}}catch(e){CLIENTES=SAMPLE.clientes;METAS=SAMPLE.metas;DEMO=true;}let INFO=null;try{if(CONFIG.INFO_JSON)INFO=await (await fetch(CONFIG.INFO_JSON+"?t="+Date.now())).json();}catch(e){}render();el("status").innerHTML=(DEMO?'modo demonstração · ':'')+(INFO&&INFO.atualizado?"dados de "+esc(INFO.atualizado):"atualizado às "+new Date().toTimeString().slice(0,5));}
+async function load(){el("status").textContent="carregando…";try{if(CONFIG.CLIENTS_CSV){CLIENTES=await fetchCSV(CONFIG.CLIENTS_CSV);METAS=CONFIG.METAS_CSV?await fetchCSV(CONFIG.METAS_CSV):[];DEMO=false;
+  PREMIA={};PREMIA_INFO=null;try{if(CONFIG.PREMIA_CSV){(await fetchCSV(CONFIG.PREMIA_CSV)).forEach(x=>{if(x.nivel&&x.chave)PREMIA[x.nivel.toUpperCase()+"|"+x.chave]={meta:+x.meta||0,real:(+x.real||0)+(+x.hoje||0),metaF:+x.meta_fat||0,realF:+x.real_fat||0,hojeF:+x.hoje_fat||0};});PREMIA_INFO=await (await fetch(CONFIG.PREMIA_INFO+"?t="+Date.now())).json();}}catch(e){}}else{CLIENTES=SAMPLE.clientes;METAS=SAMPLE.metas;DEMO=true;}}catch(e){CLIENTES=SAMPLE.clientes;METAS=SAMPLE.metas;DEMO=true;}let INFO=null;try{if(CONFIG.INFO_JSON)INFO=await (await fetch(CONFIG.INFO_JSON+"?t="+Date.now())).json();}catch(e){}render();el("status").innerHTML=(DEMO?'modo demonstração · ':'')+(INFO&&INFO.atualizado?"dados de "+esc(INFO.atualizado):"atualizado às "+new Date().toTimeString().slice(0,5));}
 function uniq(a){return[...new Set(a.filter(x=>x&&x!=""))];}
 function metaVal(nivel,chave){const m=METAS.find(x=>(x.nivel||"").toUpperCase()==nivel.toUpperCase()&&x.chave==chave);return m?(+m.meta||0):0;}
 // ---- pilar de faturamento: faturado pelo app no mês (fat_mes) contra a meta de faturamento (meta_fat) ----
 function metaFatVal(nivel,chave){const m=METAS.find(x=>(x.nivel||"").toUpperCase()==nivel.toUpperCase()&&x.chave==chave);return m?(+m.meta_fat||0):0;}
-function hasFat(){return CLIENTES.some(c=>c.fat_mes!=null&&c.fat_mes!=="");}
+function hasFatCli(){return CLIENTES.some(c=>c.fat_mes!=null&&c.fat_mes!=="");}
+function temPremia(){return Object.keys(PREMIA).length>0;}
+function hasFat(){return temPremia()||hasFatCli();}
+function premiaDe(nivel,chave){return PREMIA[nivel+"|"+chave]||null;}
 function fatMes(c){return +c.fat_mes||0;}
 function mediaMes(c){return (+String(c.fat3m||"").replace(/\D/g,"")||0)/3;}
 function fatSum(sc){let t=0;sc.forEach(c=>t+=fatMes(c));return t;}
@@ -169,7 +173,7 @@ function fR(v){return "R$ "+Math.round(v||0).toLocaleString("pt-BR");}
 function fRk(v){v=v||0;const a=Math.abs(v);return a>=1e6?"R$ "+(v/1e6).toFixed(1).replace(".",",")+" mi":a>=1e4?"R$ "+Math.round(v/1e3).toLocaleString("pt-BR")+" mil":fR(v);}
 function abaixoMedia(c){return /sim/i.test(c.comprou_mes)&&fatMes(c)>0&&fatMes(c)<mediaMes(c);}
 function faltaNav(m){const ft=Math.max(0,m.meta-m.real);const ff=hasFat()&&m.metaF?Math.max(0,m.metaF-m.realF):null;return `<span class="falta" style="text-align:right">falta ${ft}${ff!=null?`<br><span style="font-size:11px;font-weight:600;color:var(--tx2)">${ff>0?"falta "+fRk(ff):"fat. batido"}</span>`:""}</span>`;}
-function metaFor(gc,sv,rt){let nivel="GC",chave=gc;if(rt){nivel="ROTA";chave=rt;}else if(sv){nivel="SV";chave=sv;}const sc=CLIENTES.filter(c=>c.gc==gc&&(!sv||c.sv==sv)&&(!rt||c.rota==rt));const real=sc.filter(c=>/sim/i.test(c.comprou_mes)).length;return{lbl:(rt?"Rota "+rt:(sv||"GC · "+gc)),meta:metaVal(nivel,chave),real,metaF:metaFatVal(nivel,chave),realF:fatSum(sc)};}
+function metaFor(gc,sv,rt){let nivel="GC",chave=gc;if(rt){nivel="ROTA";chave=rt;}else if(sv){nivel="SV";chave=sv;}const sc=CLIENTES.filter(c=>c.gc==gc&&(!sv||c.sv==sv)&&(!rt||c.rota==rt));const real=sc.filter(c=>/sim/i.test(c.comprou_mes)).length;const o=premiaDe(nivel,chave);const lbl=(rt?"Rota "+rt:(sv||"GC · "+gc));if(o)return{lbl,meta:o.meta,real:o.real,metaF:o.metaF,realF:o.realF,hojeF:o.hojeF,oficial:true};return{lbl,meta:metaVal(nivel,chave),real,metaF:metaFatVal(nivel,chave),realF:fatSum(sc)};}
 // meta do escopo atual (0, 1 ou N gerências; com/sem sv/rt)
 function metaScope(){
   const gcs=st.gcs.length?st.gcs:uniq(CLIENTES.map(c=>c.gc));
@@ -184,6 +188,9 @@ function metaScope(){
   else if(st.gcs.length==1)lbl="GC · "+st.gcs[0];
   else if(st.gcs.length>1)lbl=st.gcs.length+" gerências";
   else lbl="BAND · todas as gerências";
+  // números oficiais do Premia Band (SAC), quando todos os itens do escopo estão lá
+  const ks=st.rt?[["ROTA",st.rt]]:st.sv?[["SV",st.sv]]:(st.gcs.length?st.gcs.map(g=>["GC",g]):Object.keys(PREMIA).filter(k=>k.startsWith("GC|")).map(k=>["GC",k.slice(3)]));const os=ks.map(k=>premiaDe(k[0],k[1]));
+  if(os.length&&os.every(Boolean)){const t=k=>os.reduce((a,o)=>a+o[k],0);return{meta:t("meta"),real:t("real"),lbl,metaF:t("metaF"),realF:t("realF"),hojeF:t("hojeF"),oficial:true};}
   return{meta,real,lbl,metaF,realF:fatSum(sc)};
 }
 const MV=(c,a,b)=>a.test(c.movimento||"")&&(!b||b.test(c.movimento||""));
@@ -336,11 +343,12 @@ function render(){
     if(mt.metaF||hasFat()){
       const metaF=fd?mt.metaF*(geo.length?scope.length/geo.length:0):mt.metaF;
       const realF=fd?fatSum(scope):mt.realF;
-      const faltaF=Math.max(0,metaF-realF);
+      const faltaF=Math.max(0,metaF-realF);const hojeTxt=(!fd&&mt.hojeF>0)?` · + ${fRk(mt.hojeF)} em pedidos de hoje`:"";
       const pctF=metaF?Math.round(realF/metaF*100):0;
       const lblF=fd?("Faturamento do dia · "+st.dias.join(", ")):("Meta faturamento app · "+mt.lbl);
-      el("meta").innerHTML+=`<div class="metacard">${ring(hasFat()?pctF:0,"var(--warn,#ffb400)")}<div class="info"><div class="lbl">${esc(lblF)}</div>${hasFat()?`<div style="font-size:20px;font-weight:800;margin-top:4px">${fRk(realF)}<span style="color:var(--tx3);font-weight:600">${metaF?" / "+fRk(metaF):""}</span></div><div class="sub" style="margin-top:2px">${metaF?(faltaF>0?`falta <b style="color:var(--red)">${fRk(faltaF)}</b> faturar pelo app`:"meta de faturamento batida"):"sem meta de faturamento neste nível"}</div>`:`<div style="font-size:20px;font-weight:800;margin-top:4px"><span style="color:var(--tx3);font-weight:600">meta ${fRk(metaF)}</span></div><div class="sub" style="margin-top:2px">o faturado pelo app entra na próxima parcial</div>`}${fd?`<div class="muted" style="margin-top:3px">rateio da meta pelo nº de clientes do dia · meta do mês ${fRk(mt.metaF)}</div>`:""}</div></div>`;
+      el("meta").innerHTML+=`<div class="metacard">${ring(hasFat()?pctF:0,"var(--warn,#ffb400)")}<div class="info"><div class="lbl">${esc(lblF)}</div>${hasFat()?`<div style="font-size:20px;font-weight:800;margin-top:4px">${fRk(realF)}<span style="color:var(--tx3);font-weight:600">${metaF?" / "+fRk(metaF):""}</span></div><div class="sub" style="margin-top:2px">${metaF?(faltaF>0?`falta <b style="color:var(--red)">${fRk(faltaF)}</b> faturar pelo app`:"meta de faturamento batida")+hojeTxt:"sem meta de faturamento neste nível"}</div>`:`<div style="font-size:20px;font-weight:800;margin-top:4px"><span style="color:var(--tx3);font-weight:600">meta ${fRk(metaF)}</span></div><div class="sub" style="margin-top:2px">o faturado pelo app entra na próxima parcial</div>`}${fd?`<div class="muted" style="margin-top:3px">rateio da meta pelo nº de clientes do dia · meta do mês ${fRk(mt.metaF)}</div>`:""}</div></div>`;
     }
+    if(mt.oficial&&!fd)el("meta").innerHTML+=`<div class="muted" style="margin:-6px 2px 14px">Metas e realizado dos 2 pilares: Premia Band oficial (SAC)${PREMIA_INFO&&PREMIA_INFO.atualizado?" · "+esc(PREMIA_INFO.atualizado):""}. As listas por cliente seguem a parcial.</div>`;
   }
   // direcional
   el("direcional").innerHTML=[
