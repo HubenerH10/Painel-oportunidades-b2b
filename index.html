@@ -69,6 +69,17 @@
   .stat .v{font-size:23px;font-weight:800;margin-top:5px;line-height:1;letter-spacing:-.02em}
   .stat .s{font-size:11px;color:var(--tx3);margin-top:4px}
   .v-red{color:var(--red)}.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-tx{color:var(--tx)}
+  .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:12px}
+  table.cons{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+  .cons th{font-size:10px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx3);font-weight:700;text-align:right;padding:8px 7px;border-bottom:1px solid var(--line);white-space:nowrap}
+  .cons th.l{text-align:left}.cons th.grp{text-align:center;color:var(--tx);border-left:1px solid var(--line)}
+  .cons td{padding:9px 7px;border-bottom:1px solid var(--line);white-space:nowrap;text-align:right}
+  .cons td.nm{text-align:left;font-weight:700;position:sticky;left:0;background:var(--card)}.cons th.nm{position:sticky;left:0;background:var(--card);text-align:left}
+  .cons td.rk{text-align:left;color:var(--tx3);width:24px}.cons .sep{border-left:1px solid var(--line)}
+  .cons tbody tr{cursor:pointer}.cons tbody tr:hover td{background:var(--line)}
+  .cons .pc{display:inline-flex;flex-direction:column;align-items:flex-end;gap:3px;font-weight:800}
+  .cons .pc i{display:block;width:44px;height:4px;border-radius:2px;background:var(--line2);overflow:hidden}.cons .pc i b{display:block;height:100%}
+  .cons tfoot td{border-bottom:none;border-top:1px solid var(--line2);font-weight:800}
   .navcard{width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;
     background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:8px}
   .navcard .t{font-weight:700;font-size:14px}
@@ -172,6 +183,20 @@ function fatSum(sc){let t=0;sc.forEach(c=>t+=fatMes(c));return t;}
 function fR(v){return "R$ "+Math.round(v||0).toLocaleString("pt-BR");}
 function fRk(v){v=v||0;const a=Math.abs(v);return a>=1e6?"R$ "+(v/1e6).toFixed(1).replace(".",",")+" mi":a>=1e4?"R$ "+Math.round(v/1e3).toLocaleString("pt-BR")+" mil":fR(v);}
 function abaixoMedia(c){return /sim/i.test(c.comprou_mes)&&fatMes(c)>0&&fatMes(c)<mediaMes(c);}
+// visão gerencial: meta, real e dif dos 2 pilares por gerência, supervisão ou rota
+function pctColor(p){return p>=100?"var(--ok)":(p>=80?"var(--warn)":"var(--red)");}
+function consTable(titulo,nome,attr,itens){
+  const temF=hasFat();
+  const rows=itens.map(x=>{const m=x.m;const pc=m.meta?m.real/m.meta*100:null,pf=(temF&&m.metaF)?m.realF/m.metaF*100:null;return {k:x.k,lbl:x.lbl,m,pc,pf,ord:(pc==null&&pf==null)?-1:Math.min(pc==null?1e9:pc,pf==null?1e9:pf)};}).sort((a,b)=>b.ord-a.ord);
+  const pcell=(p,sep)=>p==null?`<td${sep?' class="sep"':''}>—</td>`:`<td${sep?' class="sep"':''}><span class="pc"><span style="color:${pctColor(p)}">${Math.round(p)}%</span><i><b style="width:${Math.min(100,p)}%;background:${pctColor(p)}"></b></i></span></td>`;
+  const dif=(v,f)=>`<td style="font-weight:700;color:${v>=0?"var(--ok)":"var(--red)"}">${v>0?"+":""}${f(v)}</td>`;
+  const n0=v=>Math.round(v).toLocaleString("pt-BR");const fk=v=>(v<0?"−":"")+fRk(Math.abs(v));
+  const linha=(m,pc,pf)=>`<td class="sep">${n0(m.meta)}</td><td><b>${n0(m.real)}</b></td>${dif(m.real-m.meta,n0)}${pcell(pc,false)}`+(temF?(m.metaF?`<td class="sep">${fRk(m.metaF)}</td><td><b>${fRk(m.realF)}</b></td>${dif(m.realF-m.metaF,fk)}${pcell(pf,false)}`:`<td class="sep">—</td><td>${fRk(m.realF)}</td><td>—</td><td>—</td>`):"");
+  const t=metaScope();const tpc=t.meta?t.real/t.meta*100:null,tpf=(temF&&t.metaF)?t.realF/t.metaF*100:null;
+  return `<div class="sechead">${esc(titulo)} · do melhor para o pior (pelo pilar mais fraco)</div><div class="tblwrap"><table class="cons"><thead><tr><th class="l" colspan="2"></th><th class="grp" colspan="4">Cobertura</th>${temF?'<th class="grp" colspan="4">Faturamento app</th>':""}</tr><tr><th class="l">#</th><th class="nm">${esc(nome)}</th><th class="sep">Meta</th><th>Real</th><th>Dif</th><th>%</th>${temF?'<th class="sep">Meta</th><th>Real</th><th>Dif</th><th>%</th>':""}</tr></thead><tbody>`+
+    rows.map((r,i)=>`<tr class="nav" data-${attr}="${esc(r.k)}"><td class="rk">${i+1}º</td><td class="nm">${esc(r.lbl)}</td>${linha(r.m,r.pc,r.pf)}</tr>`).join("")+
+    `</tbody><tfoot><tr><td class="rk"></td><td class="nm">Total</td>${linha(t,tpc,tpf)}</tr></tfoot></table></div><div class="muted" style="margin:-4px 2px 12px">Real de cobertura = até ontem + hoje. Faturamento = faturado pelo app até ontem. Dif = real − meta. Toque numa linha para abrir.</div>`;
+}
 function faltaNav(m){const ft=Math.max(0,m.meta-m.real);const ff=hasFat()&&m.metaF?Math.max(0,m.metaF-m.realF):null;return `<span class="falta" style="text-align:right">falta ${ft}${ff!=null?`<br><span style="font-size:11px;font-weight:600;color:var(--tx2)">${ff>0?"falta "+fRk(ff):"fat. batido"}</span>`:""}</span>`;}
 function metaFor(gc,sv,rt){let nivel="GC",chave=gc;if(rt){nivel="ROTA";chave=rt;}else if(sv){nivel="SV";chave=sv;}const sc=CLIENTES.filter(c=>c.gc==gc&&(!sv||c.sv==sv)&&(!rt||c.rota==rt));const real=sc.filter(c=>/sim/i.test(c.comprou_mes)).length;const o=premiaDe(nivel,chave);const lbl=(rt?"Rota "+rt:(sv||"GC · "+gc));if(o)return{lbl,meta:o.meta,real:o.real,metaF:o.metaF,realF:o.realF,hojeF:o.hojeF,oficial:true};return{lbl,meta:metaVal(nivel,chave),real,metaF:metaFatVal(nivel,chave),realF:fatSum(sc)};}
 // meta do escopo atual (0, 1 ou N gerências; com/sem sv/rt)
@@ -370,24 +395,20 @@ function render(){
   // view
   let h="";
   if(multi){
-    h+='<div class="sechead">Gerências selecionadas</div>';
-    h+=st.gcs.slice().sort().map(g=>{const m=metaFor(g,null,null);const ft=Math.max(0,m.meta-m.real);const sc=CLIENTES.filter(c=>c.gc==g);return `<button class="navcard nav" data-gc="${esc(g)}"><span><span class="t">GC ${esc(g)}</span><br><span class="muted">${sc.length} clientes · meta ${m.meta}</span></span><span class="row" style="gap:12px">${faltaNav(m)}${chev()}</span></button>`;}).join("");
+    h+=consTable("Gerências selecionadas","Gerência","gc",st.gcs.map(g=>({k:g,lbl:"GC "+g,m:metaFor(g,null,null)})));
     h+='<button class="listtoggle" id="lt">'+(st.lista?"Ocultar lista":"Ver lista das "+st.gcs.length+" gerências ("+scope.length+")")+'</button>';
     if(st.lista)h+=planList(scope,"Todos os clientes · "+st.gcs.length+" gerências");
   } else if(none){const gcs=uniq(CLIENTES.map(c=>c.gc)).sort();
-    h+='<div class="sechead">Gerências — toque para abrir</div>';
-    h+=gcs.map(g=>{const m=metaFor(g,null,null);const ft=Math.max(0,m.meta-m.real);const op=CLIENTES.filter(c=>c.gc==g&&/alta/i.test(c.oport)).length;return `<button class="navcard nav" data-gc="${esc(g)}"><span><span class="t">GC ${esc(g)}</span><br><span class="muted">${op} oportunidade alta</span></span><span class="row" style="gap:12px">${faltaNav(m)}${chev()}</span></button>`;}).join("");
+    h+=consTable("Consolidado por gerência","Gerência","gc",gcs.map(g=>({k:g,lbl:"GC "+g,m:metaFor(g,null,null)})));
     h+='<button class="listtoggle" id="lt">'+(st.lista?"Ocultar lista":"Ver lista de toda a BAND ("+scope.length+")")+'</button>';
     if(st.lista)h+=planList(scope,"Todos os clientes · BAND");
   } else if(!sv){const svs=uniq(CLIENTES.filter(c=>c.gc==gc).map(c=>c.sv)).sort();const ac={};scope.forEach(c=>ac[c.arquetipo]=(ac[c.arquetipo]||0)+1);
     h+='<div class="sechead">Arquétipos — evidência e ação</div><div class="list" style="margin-bottom:16px">'+Object.entries(ac).map(([k,v])=>{const m=meta(k);return `<div class="card"><div class="row between"><span style="font-weight:700;font-size:13px">${esc(k)}</span><span style="color:var(--red);font-weight:800">${v}</span></div>${m.def?`<div class="sub" style="margin-top:6px">${esc(m.def)}</div>`:""}${m.ev?`<div class="actbox c-ok" style="margin-top:8px">✓ ${esc(m.ev)}</div>`:""}${m.ac?`<div style="font-size:12px;margin-top:6px;color:var(--tx2)">→ ${esc(m.ac)}</div>`:""}</div>`;}).join("")+'</div>';
-    h+='<div class="sechead">Supervisões — toque para abrir</div>';
-    h+=svs.map(s=>{const m=metaFor(gc,s,null);const ft=Math.max(0,m.meta-m.real);const op=CLIENTES.filter(c=>c.sv==s&&/alta/i.test(c.oport)).length;return `<button class="navcard nav" data-sv="${esc(s)}"><span><span class="t">${esc(s)}</span><br><span class="muted">${op} oportunidade alta</span></span><span class="row" style="gap:12px">${faltaNav(m)}${chev()}</span></button>`;}).join("");
+    h+=consTable("Consolidado por supervisão · GC "+gc,"Supervisão","sv",svs.map(v=>({k:v,lbl:v,m:metaFor(gc,v,null)})));
     h+='<button class="listtoggle" id="lt">'+(st.lista?"Ocultar lista":"Ver lista de toda a GC "+esc(gc)+" ("+scope.length+")")+'</button>';
     if(st.lista)h+=planList(scope,"Todos os clientes · GC "+esc(gc));
   } else if(!rt){const rts=uniq(CLIENTES.filter(c=>c.gc==gc&&c.sv==sv).map(c=>c.rota)).sort((a,b)=>a-b);
-    h+='<div class="sechead">Rotas — toque para abrir o plano</div>';
-    h+=rts.map(r=>{const m=metaFor(gc,sv,r);const ft=Math.max(0,m.meta-m.real);const op=CLIENTES.filter(c=>c.rota==r&&c.sv==sv&&/alta/i.test(c.oport)).length;return `<button class="navcard nav" data-rt="${esc(r)}"><span><span class="t">Rota ${esc(r)}</span><br><span class="muted">${op} oportunidade alta</span></span><span class="row" style="gap:12px">${faltaNav(m)}${chev()}</span></button>`;}).join("");
+    h+=consTable("Consolidado por rota · "+sv,"Rota","rt",rts.map(r=>({k:r,lbl:"Rota "+r,m:metaFor(gc,sv,r)})));
     h+='<button class="listtoggle" id="lt">'+(st.lista?"Ocultar lista":"Ver lista de toda a "+esc(sv)+" ("+scope.length+")")+'</button>';
     if(st.lista)h+=planList(scope,"Todos os clientes · "+esc(sv));
   } else { h+=planList(scope); }
