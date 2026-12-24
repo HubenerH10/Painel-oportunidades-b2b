@@ -158,15 +158,25 @@ let CLIENTES=[],METAS=[],DEMO=true;const st={gcs:[],sv:null,rt:null,foco:null,di
 async function fetchCSV(u){const r=await fetch(u+((u.includes("?")?"&":"?")+"t="+Date.now()));return toObjects(parseCSV(await r.text()));}
 async function load(){el("status").textContent="carregando…";try{if(CONFIG.CLIENTS_CSV){CLIENTES=await fetchCSV(CONFIG.CLIENTS_CSV);METAS=CONFIG.METAS_CSV?await fetchCSV(CONFIG.METAS_CSV):[];DEMO=false;}else{CLIENTES=SAMPLE.clientes;METAS=SAMPLE.metas;DEMO=true;}}catch(e){CLIENTES=SAMPLE.clientes;METAS=SAMPLE.metas;DEMO=true;}let INFO=null;try{if(CONFIG.INFO_JSON)INFO=await (await fetch(CONFIG.INFO_JSON+"?t="+Date.now())).json();}catch(e){}render();el("status").innerHTML=(DEMO?'modo demonstração · ':'')+(INFO&&INFO.atualizado?"dados de "+esc(INFO.atualizado):"atualizado às "+new Date().toTimeString().slice(0,5));}
 function uniq(a){return[...new Set(a.filter(x=>x&&x!=""))];}
-function metaVal(nivel,chave){const m=METAS.find(x=>(x.nivel||"").toUpperCase()==nivel.toUpperCase()&&x.chave==chave);return m?+m.meta:0;}
-function metaFor(gc,sv,rt){let nivel="GC",chave=gc;if(rt){nivel="ROTA";chave=rt;}else if(sv){nivel="SV";chave=sv;}const sc=CLIENTES.filter(c=>c.gc==gc&&(!sv||c.sv==sv)&&(!rt||c.rota==rt));const real=sc.filter(c=>/sim/i.test(c.comprou_mes)).length;return{lbl:(rt?"Rota "+rt:(sv||"GC · "+gc)),meta:metaVal(nivel,chave),real};}
+function metaVal(nivel,chave){const m=METAS.find(x=>(x.nivel||"").toUpperCase()==nivel.toUpperCase()&&x.chave==chave);return m?(+m.meta||0):0;}
+// ---- pilar de faturamento: faturado pelo app no mês (fat_mes) contra a meta de faturamento (meta_fat) ----
+function metaFatVal(nivel,chave){const m=METAS.find(x=>(x.nivel||"").toUpperCase()==nivel.toUpperCase()&&x.chave==chave);return m?(+m.meta_fat||0):0;}
+function hasFat(){return CLIENTES.some(c=>c.fat_mes!=null&&c.fat_mes!=="");}
+function fatMes(c){return +c.fat_mes||0;}
+function mediaMes(c){return (+String(c.fat3m||"").replace(/\D/g,"")||0)/3;}
+function fatSum(sc){let t=0;sc.forEach(c=>t+=fatMes(c));return t;}
+function fR(v){return "R$ "+Math.round(v||0).toLocaleString("pt-BR");}
+function fRk(v){v=v||0;const a=Math.abs(v);return a>=1e6?"R$ "+(v/1e6).toFixed(1).replace(".",",")+" mi":a>=1e4?"R$ "+Math.round(v/1e3).toLocaleString("pt-BR")+" mil":fR(v);}
+function abaixoMedia(c){return /sim/i.test(c.comprou_mes)&&fatMes(c)>0&&fatMes(c)<mediaMes(c);}
+function faltaNav(m){const ft=Math.max(0,m.meta-m.real);const ff=hasFat()&&m.metaF?Math.max(0,m.metaF-m.realF):null;return `<span class="falta" style="text-align:right">falta ${ft}${ff!=null?`<br><span style="font-size:11px;font-weight:600;color:var(--tx2)">${ff>0?"falta "+fRk(ff):"fat. batido"}</span>`:""}</span>`;}
+function metaFor(gc,sv,rt){let nivel="GC",chave=gc;if(rt){nivel="ROTA";chave=rt;}else if(sv){nivel="SV";chave=sv;}const sc=CLIENTES.filter(c=>c.gc==gc&&(!sv||c.sv==sv)&&(!rt||c.rota==rt));const real=sc.filter(c=>/sim/i.test(c.comprou_mes)).length;return{lbl:(rt?"Rota "+rt:(sv||"GC · "+gc)),meta:metaVal(nivel,chave),real,metaF:metaFatVal(nivel,chave),realF:fatSum(sc)};}
 // meta do escopo atual (0, 1 ou N gerências; com/sem sv/rt)
 function metaScope(){
   const gcs=st.gcs.length?st.gcs:uniq(CLIENTES.map(c=>c.gc));
-  let meta=0;
-  if(st.rt){meta=metaVal("ROTA",st.rt);}
-  else if(st.sv){meta=metaVal("SV",st.sv);}
-  else{gcs.forEach(g=>meta+=metaVal("GC",g));}
+  let meta=0,metaF=0;
+  if(st.rt){meta=metaVal("ROTA",st.rt);metaF=metaFatVal("ROTA",st.rt);}
+  else if(st.sv){meta=metaVal("SV",st.sv);metaF=metaFatVal("SV",st.sv);}
+  else{gcs.forEach(g=>{meta+=metaVal("GC",g);metaF+=metaFatVal("GC",g);});}
   const sc=CLIENTES.filter(c=>gcs.includes(c.gc)&&(!st.sv||c.sv==st.sv)&&(!st.rt||c.rota==st.rt));
   const real=sc.filter(c=>/sim/i.test(c.comprou_mes)).length;
   let lbl;
@@ -174,7 +184,7 @@ function metaScope(){
   else if(st.gcs.length==1)lbl="GC · "+st.gcs[0];
   else if(st.gcs.length>1)lbl=st.gcs.length+" gerências";
   else lbl="BAND · todas as gerências";
-  return{meta,real,lbl};
+  return{meta,real,lbl,metaF,realF:fatSum(sc)};
 }
 const MV=(c,a,b)=>a.test(c.movimento||"")&&(!b||b.test(c.movimento||""));
 const DPRED={
@@ -184,15 +194,16 @@ const DPRED={
   pend:c=>MV(c,/(1\u00aa|1a|primeira)/i,/pendente/i),
   positiv:c=>/sim/i.test(c.comprou_mes),
   prim:c=>MV(c,/(1\u00aa|1a|primeira)/i,/pendente/i)&&/alta/i.test(c.oport),
+  abaixo:c=>abaixoMedia(c),
   cadsped:c=>/sim/i.test(c.cadastrado)&&!/sim/i.test(c.comprou_mes),
   puxfora:c=>/(puxador|fortaleza)/i.test(c.arquetipo)&&!/sim/i.test(c.cadastrado)};
-const DLABEL={reativar:"Recompra a reativar",recja:"Recompra já",feita:"1ª feita no mês",pend:"1ª pendente",positiv:"Positivados no mês",prim:"1ª compra prioritária",cadsped:"Cadastrado sem pedido",puxfora:"Fortaleza de cobertura, sem app"};
+const DLABEL={reativar:"Recompra a reativar",recja:"Recompra já",feita:"1ª feita no mês",pend:"1ª pendente",positiv:"Positivados no mês",prim:"1ª compra prioritária",cadsped:"Cadastrado sem pedido",abaixo:"Compram abaixo da média",puxfora:"Fortaleza de cobertura, sem app"};
 function focoPred(){if(!st.foco)return null;if(st.foco.t=="arq")return c=>c.arquetipo==st.foco.v;if(st.foco.t=="dir")return DPRED[st.foco.v];return null;}
 function planList(scope,titulo){
   const ord=c=>/alta/i.test(c.oport)?0:(/média|media/i.test(c.oport)?1:2);
   const arqcnt={};scope.forEach(c=>arqcnt[c.arquetipo]=(arqcnt[c.arquetipo]||0)+1);
   const arqs=Object.entries(arqcnt).sort((a,b)=>b[1]-a[1]);
-  const dordem=["reativar","recja","feita","pend","cadsped","puxfora","prim","positiv"];
+  const dordem=["reativar","recja","feita","pend","cadsped","abaixo","puxfora","prim","positiv"];
   let h='<div class="row between" style="align-items:center;margin-bottom:2px"><div class="sechead" style="margin:0">'+(titulo||"Plano cliente a cliente")+'</div><button class="expbtn" id="expbtn">Exportar Excel</button></div>';
   h+='<div class="ffgroup"><span class="fflbl">Situação</span><div class="arqfilters">';
   h+='<button class="afchip'+(!st.foco?' on':'')+'" data-foco="">Todos ('+scope.length+')</button>';
@@ -213,6 +224,7 @@ function dir(sc){const mv=(c,a,b)=>a.test(c.movimento||"")&&(!b||b.test(c.movime
   pend:sc.filter(c=>mv(c,/(1\u00aa|1a|primeira)/i,/pendente/i)).length,
   positiv:sc.filter(c=>/sim/i.test(c.comprou_mes)).length,
   prim:sc.filter(c=>mv(c,/(1\u00aa|1a|primeira)/i,/pendente/i)&&/alta/i.test(c.oport)).length,
+  abaixo:sc.filter(abaixoMedia).length,
   cadsped:sc.filter(c=>/sim/i.test(c.cadastrado)&&!/sim/i.test(c.comprou_mes)).length,
   puxfora:sc.filter(c=>/(puxador|fortaleza)/i.test(c.arquetipo)&&!/sim/i.test(c.cadastrado)).length};}
 function impRating(p){if(p===""||p==null)return{l:"Sem meta",c:"c-mut",v:"v-tx"};const n=+p;if(n>=80)return{l:"Forte",c:"c-ok",v:"v-ok"};if(n>=50)return{l:"Médio",c:"c-warn",v:"v-warn"};return{l:"Fraco",c:"c-red",v:"v-red"};}
@@ -228,7 +240,7 @@ function curScope(){
 }
 function exportXLS(){
   const rows=curScope();
-  const cols=[["gc","GC"],["sv","Supervisão"],["rota","Rota"],["dia_visita","Dia visita"],["cod","Código PV"],["nome","Nome fantasia"],["segmento","Segmento"],["arquetipo","Arquétipo"],["movimento","Situação"],["cadastrado","Cadastrado app"],["comprou_mes","Comprou no mês"],["oport","Prioridade"],["imp","Imperdoáveis %"],["fat3m","Faturamento 3m"],["cx_mes","Caixas/mês"],["obs","Observação"]];
+  const cols=[["gc","GC"],["sv","Supervisão"],["rota","Rota"],["dia_visita","Dia visita"],["cod","Código PV"],["nome","Nome fantasia"],["segmento","Segmento"],["arquetipo","Arquétipo"],["movimento","Situação"],["cadastrado","Cadastrado app"],["comprou_mes","Comprou no mês"],["fat_mes","Faturado app no mês"],["oport","Prioridade"],["imp","Imperdoáveis %"],["fat3m","Faturamento 3m"],["cx_mes","Caixas/mês"],["obs","Observação"]];
   const esc2=v=>{v=(v==null?"":String(v));return /[";\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;};
   let csv=cols.map(c=>c[1]).join(";")+"\r\n";
   rows.forEach(r=>{csv+=cols.map(c=>esc2(r[c[0]])).join(";")+"\r\n";});
@@ -264,11 +276,11 @@ function matchDia(c){return !st.dias.length||diasOf(c).some(d=>st.dias.includes(
 function clientCard(c){
   const m=meta(c.arquetipo);
   const opb=/alta/i.test(c.oport)?'<span class="chip c-red">Alta</span>':(/média|media/i.test(c.oport)?'<span class="chip c-mut">Média</span>':'');
-  const conta=!/sim/i.test(c.comprou_mes)?'<span class="chip c-ok">+1 meta</span>':'';
+  const conta=!/sim/i.test(c.comprou_mes)?'<span class="chip c-ok">+1 meta</span>':(abaixoMedia(c)?'<span class="chip c-warn">+R$</span>':'');
   const cadOk=/sim/i.test(c.cadastrado);const ir=impRating(c.imp);
   return `<details class="ccard"><summary><div class="crow"><div><div class="cname">${esc(c.nome)}</div><div class="muted">${esc(c.cod)} · ${esc(c.segmento)}</div></div><div class="cright">${c.dia_visita?`<span class="chip c-mut">${esc(c.dia_visita)}</span>`:""}${opb}${conta}<svg class="ic chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></div></div></summary><div class="cbody">
     <div style="margin:2px 0 9px;display:flex;flex-wrap:wrap;gap:6px"><span class="chip c-gr">${esc(c.arquetipo)}</span><span class="chip ${movClass(c.movimento)}">${esc(c.movimento)}</span><span class="chip ${ir.c}">Imperd. ${c.imp?esc(c.imp)+"% · ":""}${ir.l}</span></div>
-    <div class="split" style="border-top:none;padding-top:0;margin-top:0"><div><div class="lbl">Histórico 3m</div><div style="font-size:13px;margin-top:3px;font-weight:600">${esc(c.fat3m)} · ${esc(c.cx_mes)}</div><div class="sub" style="margin-top:2px">${esc((c.itens||"").split("|").join(", "))}</div></div><div><div class="lbl">Agora${c.dia_visita?" · visita "+esc(c.dia_visita):""}</div><div style="font-size:13px;margin-top:3px;font-weight:600">${/sim/i.test(c.comprou_mes)?"✓ comprou este mês":"sem pedido"}</div><div style="font-size:12px;margin-top:2px;font-weight:600;color:${cadOk?"var(--ok)":"var(--tx3)"}">${cadOk?"cadastrado":"não cadastrado"}</div></div></div>
+    <div class="split" style="border-top:none;padding-top:0;margin-top:0"><div><div class="lbl">Histórico 3m</div><div style="font-size:13px;margin-top:3px;font-weight:600">${esc(c.fat3m)} · ${esc(c.cx_mes)}</div><div class="sub" style="margin-top:2px">${esc((c.itens||"").split("|").join(", "))}</div></div><div><div class="lbl">Agora${c.dia_visita?" · visita "+esc(c.dia_visita):""}</div><div style="font-size:13px;margin-top:3px;font-weight:600">${/sim/i.test(c.comprou_mes)?"✓ comprou este mês":"sem pedido"}</div>${hasFat()?`<div class="sub" style="margin-top:2px">${fatMes(c)>0?fR(fatMes(c))+" pelo app no mês":"R$ 0 pelo app no mês"}${mediaMes(c)>0?" · média "+fR(mediaMes(c))+"/mês":""}</div>`:""}<div style="font-size:12px;margin-top:2px;font-weight:600;color:${cadOk?"var(--ok)":"var(--tx3)"}">${cadOk?"cadastrado":"não cadastrado"}</div></div></div>
     <div class="actbox c-ok" style="margin-top:10px">✓ ${esc(m.ev)}</div><div style="font-size:12px;margin-top:7px;color:var(--tx2)">→ ${esc(m.ac)}</div>
   </div></details>`;
 }
@@ -300,13 +312,14 @@ function render(){
     <div class="g"><b>A ideia:</b> digitalizar o cliente não faz perder cobertura — pelo contrário. O painel mostra, por gerência e rota, quem converter e quem está com a cobertura frágil.</div>
     <div class="g"><b>Arquétipos</b> (o que o cliente é):<br>• <b>Base ampla</b> — o grupo mais numeroso da base, volume baixo e cesta simples.<br>• <b>Fortaleza de cobertura</b> — cliente pequeno que, na média de 3 meses, sempre carrega os itens de cobertura (Zero, Kapo, Powerade, cerveja). Quando ainda não tem app, é uma "fortaleza de cobertura, sem app": passá-lo pro app não tira cobertura, só troca o canal do pedido.<br>• <b>Potencial</b> — base ampla que já dá sinais de crescer.<br>• <b>Médio</b> e <b>Grande</b> — porte intermediário e âncoras de volume.<br>• <b>Novo na base</b> — entrou agora, ainda sem histórico de 3 meses.</div>
     <div class="g"><b>Movimento</b>:<br>• <b>Recompra reativar</b> — comprou no app e parou; é só refazer.<br>• <b>1ª pendente</b> — nunca pediu no app; oportunidade nova.<br>• <b>Cadastrado sem pedido</b> — já tem cadastro, falta o primeiro pedido.</div>
+    <div class="g"><b>2 pilares, peso igual</b>: <b>cobertura</b> (clientes que pediram no app no mês) e <b>faturamento</b> (R$ faturado pelo app no mês, com cerveja), cada um contra a sua meta do Premia Band. Um não fecha sem o outro. <b>Compram abaixo da média</b> = já pedem no app, mas menos que a média mensal dos últimos 3 meses (todos os canais): é onde buscar faturamento.</div>
     <div class="g"><b>Imperdoáveis</b> — percentual dos itens de cobertura obrigatórios que o cliente atinge. Fraco = cobertura em risco.</div>
     <div class="g"><b>Segmentos foco</b> — a cobertura pesa diferente por canal: take-home (As 1-4, padaria, mercearia) puxam Kapo, Powerade e refrigerantes; boteco e adega puxam cerveja. Priorize onde o item de cobertura tem mais peso no segmento.</div>
     <div class="cta"><b>Tabela promocional do app:</b> está em construção com o time Digital pra impulsionar a cobertura. Enquanto não libera, entre em contato com o time Digital — é foco ter essa tabela.</div>
   </div></details>`;
   // foco
   let fx="";
-  if(rt){const mt=metaFor(gc,sv,rt);const ft=Math.max(0,mt.meta-mt.real);fx=`Faltam <b>${ft}</b> pra meta desta rota e há <b>${d.puxfora}</b> fortalezas de cobertura sem app. Ataque os prioritários.`;}
+  if(rt){const mt=metaFor(gc,sv,rt);const ft=Math.max(0,mt.meta-mt.real);const ff=hasFat()&&mt.metaF?Math.max(0,mt.metaF-mt.realF):null;fx=`Nesta rota faltam <b>${ft}</b> clientes pra meta de cobertura${ff!=null?(ff>0?` e <b>${fRk(ff)}</b> pra meta de faturamento`:"; a meta de faturamento já foi batida"):""}. Há <b>${d.puxfora}</b> fortalezas de cobertura sem app${hasFat()?` e <b>${d.abaixo}</b> clientes comprando abaixo da média`:""}. Ataque os prioritários.`;}
   else{const nome=rt?("rota "+rt):(sv?sv:(gc?("GC "+gc):"A operação"));fx=`<b>${nome}</b> tem <b>${d.puxfora}</b> fortalezas de cobertura ainda sem app e <b>${d.reativar}</b> recompras pra reativar. ${gc?"Abra o próximo nível e ataque os prioritários.":"Comece pelas gerências com mais oportunidade."}`;}
   el("focus").innerHTML=`<div class="focus"><div class="ico">${bulb()}</div><div><div class="t">Onde focar a conversão</div><div class="d">${fx}</div></div></div>`;
   // meta — sempre visível (BAND total, N gerências, GC, SV ou rota)
@@ -319,6 +332,15 @@ function render(){
     const pct=metaV?Math.round(realV/metaV*100):0;
     const lbl=fd?("Meta do dia · "+st.dias.join(", ")):("Meta app · "+mt.lbl);
     el("meta").innerHTML=`<div class="metacard">${ring(pct,"var(--red)")}<div class="info"><div class="lbl">${esc(lbl)}</div><div style="font-size:20px;font-weight:800;margin-top:4px">${realV}<span style="color:var(--tx3);font-weight:600">/${metaV}</span></div><div class="sub" style="margin-top:2px">falta <b style="color:var(--red)">${falta}</b> cadastrar + pedir no app</div>${fd?`<div class="muted" style="margin-top:3px">rateio: ${scope.length} de ${geo.length} clientes · meta do mês ${mt.meta}</div>`:""}</div></div>`;
+    // pilar 2 — faturamento pelo app
+    if(mt.metaF||hasFat()){
+      const metaF=fd?mt.metaF*(geo.length?scope.length/geo.length:0):mt.metaF;
+      const realF=fd?fatSum(scope):mt.realF;
+      const faltaF=Math.max(0,metaF-realF);
+      const pctF=metaF?Math.round(realF/metaF*100):0;
+      const lblF=fd?("Faturamento do dia · "+st.dias.join(", ")):("Meta faturamento app · "+mt.lbl);
+      el("meta").innerHTML+=`<div class="metacard">${ring(hasFat()?pctF:0,"var(--warn,#ffb400)")}<div class="info"><div class="lbl">${esc(lblF)}</div>${hasFat()?`<div style="font-size:20px;font-weight:800;margin-top:4px">${fRk(realF)}<span style="color:var(--tx3);font-weight:600">${metaF?" / "+fRk(metaF):""}</span></div><div class="sub" style="margin-top:2px">${metaF?(faltaF>0?`falta <b style="color:var(--red)">${fRk(faltaF)}</b> faturar pelo app`:"meta de faturamento batida"):"sem meta de faturamento neste nível"}</div>`:`<div style="font-size:20px;font-weight:800;margin-top:4px"><span style="color:var(--tx3);font-weight:600">meta ${fRk(metaF)}</span></div><div class="sub" style="margin-top:2px">o faturado pelo app entra na próxima parcial</div>`}${fd?`<div class="muted" style="margin-top:3px">rateio da meta pelo nº de clientes do dia · meta do mês ${fRk(mt.metaF)}</div>`:""}</div></div>`;
+    }
   }
   // direcional
   el("direcional").innerHTML=[
@@ -329,6 +351,7 @@ function render(){
    ["Positivados no mês",d.positiv,"v-ok","com ao menos um pedido no app este mês","positiv"],
    ["① 1ª compra",d.prim,"v-red","1ª compra prioritária (oportunidade alta)","prim"],
    ["② Cadastr. sem pedido",d.cadsped,"v-warn","já têm cadastro, falta o 1º pedido","cadsped"],
+   ["Compram abaixo da média",d.abaixo,"v-warn","pedem no app, mas menos que a média de 3 meses","abaixo"],
    ["Fortaleza de cobertura, sem app",d.puxfora,"v-red","seguram a cobertura e ainda não têm app","puxfora"]
   ].map(x=>{const on=st.foco&&st.foco.t=="dir"&&st.foco.v==x[4];return `<div class="stat statclick${on?' staton':''}" data-dir="${x[4]}"><div class="lbl">${x[0]}</div><div class="v ${x[2]}">${x[1]}</div><div class="s">${x[3]}</div></div>`;}).join("");
   const arqc={};scope.forEach(c=>arqc[c.arquetipo]=(arqc[c.arquetipo]||0)+1);
@@ -340,23 +363,23 @@ function render(){
   let h="";
   if(multi){
     h+='<div class="sechead">Gerências selecionadas</div>';
-    h+=st.gcs.slice().sort().map(g=>{const m=metaFor(g,null,null);const ft=Math.max(0,m.meta-m.real);const sc=CLIENTES.filter(c=>c.gc==g);return `<button class="navcard nav" data-gc="${esc(g)}"><span><span class="t">GC ${esc(g)}</span><br><span class="muted">${sc.length} clientes · meta ${m.meta}</span></span><span class="row" style="gap:12px"><span class="falta">falta ${ft}</span>${chev()}</span></button>`;}).join("");
+    h+=st.gcs.slice().sort().map(g=>{const m=metaFor(g,null,null);const ft=Math.max(0,m.meta-m.real);const sc=CLIENTES.filter(c=>c.gc==g);return `<button class="navcard nav" data-gc="${esc(g)}"><span><span class="t">GC ${esc(g)}</span><br><span class="muted">${sc.length} clientes · meta ${m.meta}</span></span><span class="row" style="gap:12px">${faltaNav(m)}${chev()}</span></button>`;}).join("");
     h+='<button class="listtoggle" id="lt">'+(st.lista?"Ocultar lista":"Ver lista das "+st.gcs.length+" gerências ("+scope.length+")")+'</button>';
     if(st.lista)h+=planList(scope,"Todos os clientes · "+st.gcs.length+" gerências");
   } else if(none){const gcs=uniq(CLIENTES.map(c=>c.gc)).sort();
     h+='<div class="sechead">Gerências — toque para abrir</div>';
-    h+=gcs.map(g=>{const m=metaFor(g,null,null);const ft=Math.max(0,m.meta-m.real);const op=CLIENTES.filter(c=>c.gc==g&&/alta/i.test(c.oport)).length;return `<button class="navcard nav" data-gc="${esc(g)}"><span><span class="t">GC ${esc(g)}</span><br><span class="muted">${op} oportunidade alta</span></span><span class="row" style="gap:12px"><span class="falta">falta ${ft}</span>${chev()}</span></button>`;}).join("");
+    h+=gcs.map(g=>{const m=metaFor(g,null,null);const ft=Math.max(0,m.meta-m.real);const op=CLIENTES.filter(c=>c.gc==g&&/alta/i.test(c.oport)).length;return `<button class="navcard nav" data-gc="${esc(g)}"><span><span class="t">GC ${esc(g)}</span><br><span class="muted">${op} oportunidade alta</span></span><span class="row" style="gap:12px">${faltaNav(m)}${chev()}</span></button>`;}).join("");
     h+='<button class="listtoggle" id="lt">'+(st.lista?"Ocultar lista":"Ver lista de toda a BAND ("+scope.length+")")+'</button>';
     if(st.lista)h+=planList(scope,"Todos os clientes · BAND");
   } else if(!sv){const svs=uniq(CLIENTES.filter(c=>c.gc==gc).map(c=>c.sv)).sort();const ac={};scope.forEach(c=>ac[c.arquetipo]=(ac[c.arquetipo]||0)+1);
     h+='<div class="sechead">Arquétipos — evidência e ação</div><div class="list" style="margin-bottom:16px">'+Object.entries(ac).map(([k,v])=>{const m=meta(k);return `<div class="card"><div class="row between"><span style="font-weight:700;font-size:13px">${esc(k)}</span><span style="color:var(--red);font-weight:800">${v}</span></div>${m.def?`<div class="sub" style="margin-top:6px">${esc(m.def)}</div>`:""}${m.ev?`<div class="actbox c-ok" style="margin-top:8px">✓ ${esc(m.ev)}</div>`:""}${m.ac?`<div style="font-size:12px;margin-top:6px;color:var(--tx2)">→ ${esc(m.ac)}</div>`:""}</div>`;}).join("")+'</div>';
     h+='<div class="sechead">Supervisões — toque para abrir</div>';
-    h+=svs.map(s=>{const m=metaFor(gc,s,null);const ft=Math.max(0,m.meta-m.real);const op=CLIENTES.filter(c=>c.sv==s&&/alta/i.test(c.oport)).length;return `<button class="navcard nav" data-sv="${esc(s)}"><span><span class="t">${esc(s)}</span><br><span class="muted">${op} oportunidade alta</span></span><span class="row" style="gap:12px"><span class="falta">falta ${ft}</span>${chev()}</span></button>`;}).join("");
+    h+=svs.map(s=>{const m=metaFor(gc,s,null);const ft=Math.max(0,m.meta-m.real);const op=CLIENTES.filter(c=>c.sv==s&&/alta/i.test(c.oport)).length;return `<button class="navcard nav" data-sv="${esc(s)}"><span><span class="t">${esc(s)}</span><br><span class="muted">${op} oportunidade alta</span></span><span class="row" style="gap:12px">${faltaNav(m)}${chev()}</span></button>`;}).join("");
     h+='<button class="listtoggle" id="lt">'+(st.lista?"Ocultar lista":"Ver lista de toda a GC "+esc(gc)+" ("+scope.length+")")+'</button>';
     if(st.lista)h+=planList(scope,"Todos os clientes · GC "+esc(gc));
   } else if(!rt){const rts=uniq(CLIENTES.filter(c=>c.gc==gc&&c.sv==sv).map(c=>c.rota)).sort((a,b)=>a-b);
     h+='<div class="sechead">Rotas — toque para abrir o plano</div>';
-    h+=rts.map(r=>{const m=metaFor(gc,sv,r);const ft=Math.max(0,m.meta-m.real);const op=CLIENTES.filter(c=>c.rota==r&&c.sv==sv&&/alta/i.test(c.oport)).length;return `<button class="navcard nav" data-rt="${esc(r)}"><span><span class="t">Rota ${esc(r)}</span><br><span class="muted">${op} oportunidade alta</span></span><span class="row" style="gap:12px"><span class="falta">falta ${ft}</span>${chev()}</span></button>`;}).join("");
+    h+=rts.map(r=>{const m=metaFor(gc,sv,r);const ft=Math.max(0,m.meta-m.real);const op=CLIENTES.filter(c=>c.rota==r&&c.sv==sv&&/alta/i.test(c.oport)).length;return `<button class="navcard nav" data-rt="${esc(r)}"><span><span class="t">Rota ${esc(r)}</span><br><span class="muted">${op} oportunidade alta</span></span><span class="row" style="gap:12px">${faltaNav(m)}${chev()}</span></button>`;}).join("");
     h+='<button class="listtoggle" id="lt">'+(st.lista?"Ocultar lista":"Ver lista de toda a "+esc(sv)+" ("+scope.length+")")+'</button>';
     if(st.lista)h+=planList(scope,"Todos os clientes · "+esc(sv));
   } else { h+=planList(scope); }
